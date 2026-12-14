@@ -1,0 +1,229 @@
+# =====================================================================
+#  JULEQUIZ 2026
+#  Slik legger du til et spørsmål: kopier en blokk som starter med «- »,
+#  lim den inn under de andre i samme runde og endre teksten.
+#  Innrykk (mellomrom i starten av linja) betyr noe – bruk mellomrom, ikke tab.
+#  Se README.md for alle muligheter.
+# =====================================================================
+
+tittel: Den store julequizen
+undertittel: IT, spill, julesanger og julefilmer
+ikon: 🎄
+tema: jul            # jul | standard
+fag: [IT, Programmering, Teknologi]
+beskrivelse: Fire runder med IT-forkortelser, spillogoer, julesanger og sitater fra julefilmer.
+
+regler:
+  - Jobb i lag på 2–4 personer, og skriv svarene på svararket.
+  - Ingen mobiler eller PC-er – bare hodet!
+  - Alle svarene kommer **til slutt**. Da bytter vi ark og retter hverandre.
+
+runder:
+
+  # -------------------------------------------------------------------
+  - tittel: Forkortelser
+    ikon: 💻
+    instruks: Hva står forkortelsen for?
+    poeng: 1
+    sporsmal:
+      - tekst: HDMI
+        svar: High-Definition Multimedia Interface
+      - tekst: USB
+        svar: Universal Serial Bus
+      - tekst: DPI
+        svar: Dots Per Inch
+        forklaring: Punkter per tomme – brukes om skrivere, skannere og mus.
+      - tekst: PPI
+        svar: Pixels Per Inch
+        forklaring: Piksler per tomme – brukes om skjermer og digitale bilder.
+      - tekst: RGB
+        svar: Red, Green, Blue
+        forklaring: Additiv fargemodell – lys som blandes. Brukes på skjermer.
+      - tekst: CMYK
+        svar: Cyan, Magenta, Yellow, Key (svart)
+        forklaring: Subtraktiv fargemodell – blekk som blandes. Brukes ved trykk. K står for «key plate», som var den svarte trykkplata.
+      - tekst: CPU
+        svar: Central Processing Unit
+        forklaring: Prosessoren – «hjernen» i datamaskinen.
+      - tekst: GPU
+        svar: Graphics Processing Unit
+        forklaring: Skjermkortets prosessor. Brukes også mye til KI.
+      - tekst: RAM
+        svar: Random Access Memory
+      - tekst: SSD
+        svar: Solid State Drive
+      - tekst: URL
+        svar: Uniform Resource Locator
+        forklaring: Nettadressen, f.eks. https://hausnes.no/quiz
+      - tekst: HTML
+        svar: HyperText Markup Language
+      - tekst: PDF
+        svar: Portable Document Format
+      - tekst: NPC
+        svar: Non-Player Character
+        godta: Non-Playable Character
+        forklaring: En figur i et spill som styres av datamaskinen, ikke av en spiller.
+      - tekst: FPS
+        svar:
+          Grafikk: Frames Per Second
+          Spill: First-Person Shooter
+        forklaring: To riktige svar – ett poeng for hvert!
+      - tekst: Wi-Fi
+        bonus: true
+        svar: Ingenting!
+        godta: Wireless Fidelity (gi gjerne poeng for dette også)
+        forklaring: «Wi-Fi» er et varemerkenavn laget av et reklamebyrå i 1999. «Wireless Fidelity» ble lagt til i etterkant og er egentlig en myte.
+
+  # -------------------------------------------------------------------
+  - tittel: Spillogoer
+    ikon: 🎮
+    instruks: Hvilket spill (eller hvilken spillserie) hører logoen til?
+    poeng: 1
+    sporsmal:
+      - bilde: bilder/spill-01.svg
+        svar: Minecraft
+        forklaring: Mojang, 2011. Verdens mestselgende spill.
+      - bilde: bilder/spill-02.svg
+        svar: Mortal Kombat
+        forklaring: Dragelogoen har vært med siden det første arkadespillet i 1992.
+      - bilde: bilder/spill-03.svg
+        effekt: silhuett
+        svar: Overwatch
+        forklaring: Blizzard Entertainment, 2016.
+      - bilde: bilder/spill-04.png
+        svar: Fortnite
+        forklaring: Epic Games, 2017.
+      - bilde: bilder/spill-05.svg
+        lys: true
+        svar: Roblox
+        forklaring: Lansert i 2006.
+      - bilde: bilder/spill-06.svg
+        svar: Pac-Man
+        forklaring: Namco, 1980.
+      - bilde: bilder/spill-07.png
+        svar: Pokémon
+        forklaring: Pokéballen. De første spillene kom i Japan i 1996.
+      - bilde: bilder/spill-08.svg
+        svar: The Legend of Zelda
+        forklaring: Triforce – symbolet går igjen i hele Zelda-serien siden 1986.
+      - bilde: bilder/spill-09.svg
+        svar: Valorant
+        forklaring: Riot Games, 2020.
+      - bilde: bilder/spill-10.svg
+        svar: Among Us
+        forklaring: Innersloth, 2018. Ble enormt populært under pandemien i 2020.
+      - bilde: bilder/spill-11.svg
+        svar: Tetris
+        forklaring: Laget av Aleksej Pajitnov i Sovjetunionen i 1984.
+      - bilde: bilder/spill-12.svg
+        effekt: uskarp
+        svar: Super Mario Bros.
+        forklaring: Nintendo, 1985.
+
+  # -------------------------------------------------------------------
+  - tittel: Julesanger
+    ikon: 🎶
+    instruks: Hvilken julesang er strofen hentet fra?
+    poeng: 1
+    sporsmal:
+      - strofe: "I gave you my heart,\nbut the very next day you gave it away"
+        svar: Last Christmas
+        forklaring: Wham! (1984)
+      - strofe: Fall nu neder …
+        svar: O helga natt
+        forklaring: Melodi av Adolphe Adam (1847)
+      - strofe: "I don't want a lot for Christmas,\nthere is just one thing I need"
+        svar: All I Want for Christmas Is You
+        forklaring: Mariah Carey (1994)
+      - strofe: skjønn er sjelenes pilegrimsgang
+        svar: Deilig er jorden
+      - strofe: "Oh, the weather outside is frightful,\nbut the fire is so delightful"
+        svar: Let It Snow! Let It Snow! Let It Snow!
+        godta: Let It Snow
+      - strofe: "The boys of the NYPD choir\nwere singing «Galway Bay»"
+        svar: Fairytale of New York
+        forklaring: The Pogues og Kirsty MacColl (1987)
+      - strofe: med sin julegrøt, så god og søt
+        svar: På låven sitter nissen
+        godta: Nissen på låven
+      - strofe: "So this is Christmas,\nand what have you done?"
+        svar: Happy Xmas (War Is Over)
+        forklaring: John Lennon og Yoko Ono (1971)
+      - strofe: Top to toe in tailbacks …
+        svar: Driving Home for Christmas
+        forklaring: Chris Rea (1986)
+      - strofe: próspero año y felicidad
+        svar: Feliz Navidad
+        forklaring: José Feliciano (1970)
+      - strofe: "Santa, tell me if you're really there"
+        svar: Santa Tell Me
+        forklaring: Ariana Grande (2014)
+      - strofe: "Jingle bell time is a swell time\nto go glidin' in a one-horse sleigh"
+        svar: Jingle Bell Rock
+        forklaring: Bobby Helms (1957)
+
+  # -------------------------------------------------------------------
+  - tittel: Julefilmer
+    ikon: 🎬
+    instruks: Hvilken film er sitatet fra, hvem sier det, og hvilken skuespiller spiller rollen?
+    poeng: 1          # per del av svaret – her blir det 3 poeng per spørsmål
+    sporsmal:
+      - sitat: This is my house. I have to defend it.
+        svar:
+          Film: Alene hjemme (Home Alone, 1990)
+          Karakter: Kevin McCallister
+          Skuespiller: Macaulay Culkin
+      - sitat: The same procedure as every year, James!
+        svar:
+          Film: Grevinnen og hovmesteren (Dinner for One, 1963)
+          Karakter: Miss Sophie (grevinnen)
+          Skuespiller: May Warden
+        forklaring: Hovmesteren James spilles av Freddie Frinton. Sendes på NRK hver lille julaften.
+      - sitat: Buddy the Elf! What's your favorite color?
+        svar:
+          Film: Elf (2003)
+          Karakter: Buddy
+          Skuespiller: Will Ferrell
+      - sitat: "Sotete kinn – men ingen feiergutt.\nHatt med fjær – men ingen skogvokter.\nArmbrøst og koger – men ingen jeger."
+        svar:
+          Film: Tre nøtter til Askepott (1973)
+          Karakter: Askepott
+          Skuespiller: Libuše Šafránková
+        forklaring: Gåten Askepott gir prinsen (fritt oversatt). Prinsen spilles av Pavel Trávníček.
+      - sitat: "Hate, hate, hate. Hate, hate, hate.\nDouble hate. LOATHE ENTIRELY!"
+        svar:
+          Film: Grinchen (How the Grinch Stole Christmas, 2000)
+          Karakter: Grinchen
+          Skuespiller: Jim Carrey
+      - sitat: To me, you are perfect.
+        svar:
+          Film: Love Actually (2003)
+          Karakter: Mark
+          Skuespiller: Andrew Lincoln
+        forklaring: Skrevet på plakater som Mark viser fram i døra hos Juliet.
+      - sitat: "One thing about trains: it doesn't matter where they're going.\nWhat matters is deciding to get on."
+        svar:
+          Film: Polarekspressen (The Polar Express, 2004)
+          Karakter: Konduktøren
+          Skuespiller: Tom Hanks
+        forklaring: Tom Hanks spiller flere roller i filmen, blant annet julenissen.
+      - sitat: Now I have a machine gun. Ho-ho-ho.
+        svar:
+          Film: Die Hard (1988)
+          Karakter: John McClane
+          Skuespiller: Bruce Willis
+        forklaring: Evig diskusjon – er Die Hard en julefilm?
+      - sitat: Keep the change, ya filthy animal!
+        bonus: true
+        svar:
+          Film: Alene hjemme (Home Alone, 1990)
+          Karakter: Johnny (gangsteren i filmen Kevin ser på)
+          Skuespiller: Ralph Foody
+        forklaring: Lurespørsmål! Kevin spiller av replikken fra den oppdiktede gangsterfilmen «Angels with Filthy Souls».
+
+      # TODO: Reisen til julestjernen – legg inn et sitat du vet er riktig, så er spørsmålet klart:
+      # - sitat: ...
+      #   svar:
+      #     Film: Reisen til julestjernen (2012)
+      #     Karakter: ...
+      #     Skuespiller: ...

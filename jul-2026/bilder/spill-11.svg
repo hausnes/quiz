@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200">
+  <defs>
+    <g id="b"><rect width="40" height="40" stroke="#111" stroke-width="3"/><path d="M4 4 H36 L30 10 H10 V30 L4 36 Z" fill="#fff" opacity=".35"/></g>
+  </defs>
+  <!-- T-brikke -->
+  <g fill="#a000f0"><use href="#b" x="20" y="20"/><use href="#b" x="60" y="20"/><use href="#b" x="100" y="20"/><use href="#b" x="60" y="60"/></g>
+  <!-- L-brikke -->
+  <g fill="#f0a000"><use href="#b" x="180" y="60"/><use href="#b" x="180" y="100"/><use href="#b" x="180" y="140"/><use href="#b" x="140" y="140"/></g>
+  <!-- S-brikke -->
+  <g fill="#00c000"><use href="#b" x="20" y="140"/><use href="#b" x="60" y="140"/><use href="#b" x="60" y="100"/><use href="#b" x="100" y="100"/></g>
+  <!-- I-brikke -->
+  <g fill="#00d8f0"><use href="#b" x="140" y="20"/><use href="#b" x="180" y="20"/></g>
+  <g fill="#f0f000"><use href="#b" x="100" y="140"/><use href="#b" x="140" y="100"/></g>
+</svg>

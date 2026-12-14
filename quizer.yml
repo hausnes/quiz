@@ -1,0 +1,5 @@
+# Quizene som vises på forsiden (hausnes.no/quiz), i denne rekkefølgen.
+# Hver linje er navnet på en mappe som inneholder index.html og quiz.yml.
+# Ny quiz: kopier mappa «_mal», gi den et nytt navn og legg navnet til her.
+
+- jul-2026

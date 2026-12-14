@@ -1,0 +1,92 @@
+# =====================================================================
+#  MAL FOR NY QUIZ
+#  1. Kopier hele mappa «_mal» og gi kopien et nytt navn, f.eks. «it2-nettverk».
+#     Navnet blir adressen: hausnes.no/quiz/it2-nettverk/
+#  2. Endre denne fila.
+#  3. Legg mappenavnet til i ../quizer.yml så quizen vises på forsiden.
+#
+#  Innrykk betyr noe – bruk mellomrom (ikke tab). Har teksten et kolon (:)
+#  eller starter med et spesialtegn, sett den i "anførselstegn".
+# =====================================================================
+
+tittel: Eksempelquiz
+undertittel: Viser alle spørsmålstypene
+ikon: 🧠              # emoji, eller et bilde: bilder/logo.svg
+tema: standard        # standard | jul
+fag: [Programmering]  # brukes til filteret på forsiden
+beskrivelse: Kort tekst som vises på forsiden.
+fasit: enkel          # enkel = ett svar per lysbilde | liste = alle svarene i en liste
+
+regler:               # valgfritt – vises som eget lysbilde etter tittelen
+  - Jobb to og to.
+  - Svarene kommer til slutt.
+
+runder:
+  - tittel: Alle spørsmålstypene
+    ikon: 🧪
+    instruks: Svar så godt du kan!   # vises på rundelysbildet og nederst på hvert spørsmål
+    poeng: 1                         # poeng per svar (kan overstyres per spørsmål)
+    sporsmal:
+
+      # Kort tekst vises stort (fint for forkortelser):
+      - tekst: HTTP
+        svar: HyperText Transfer Protocol
+
+      # Lengre tekst vises som et vanlig spørsmål:
+      - tekst: Hvilket år ble World Wide Web oppfunnet?
+        svar: "1989"
+        godta: 1990 eller 1991        # vises i fasiten som «godtar også»
+        forklaring: Tim Berners-Lee foreslo det ved CERN i 1989.
+
+      # Flervalg – svaret kan være bokstaven eller teksten:
+      - tekst: Hvilket av disse er et programmeringsspråk?
+        alternativer: [HTML, CSS, Python, JSON]
+        svar: C
+        forklaring: HTML og CSS beskriver innhold og utseende, JSON er et dataformat.
+
+      # Kode – skriv koden under «|» med innrykk:
+      - tekst: Hva skriver programmet ut?
+        kode: |
+          tall = [3, 1, 4, 1, 5]
+          print(sum(tall) * 2)
+        svar: "28"
+
+      # Bilde – legg bildet i mappa «bilder». Gi bildene nøytrale navn
+      # (ikke «minecraft.png»), ellers kan elevene se svaret i filnavnet.
+      - tekst: Hva er dette?
+        bilde: bilder/eksempel.svg
+        svar: En datamaskin
+      # Effekter for bilder (fjernes automatisk i fasiten):
+      #   effekt: silhuett   – bare omrisset
+      #   effekt: uskarp     – uskarpt bilde
+      #   effekt: gratone    – svart-hvitt
+      #   zoom: 3            – zoomet inn …
+      #   fokus: 20% 70%     – … på dette punktet (x y)
+      #   lys: true          – hvit bakgrunn bak bildet (for mørke logoer)
+      - bilde: bilder/eksempel.svg
+        effekt: silhuett
+        svar: En datamaskin (silhuett)
+
+      # Sitat og sangtekst:
+      - sitat: Talk is cheap. Show me the code.
+        svar: Linus Torvalds
+      - strofe: "Dette er en sangtekst\nover to linjer"
+        svar: Navn på sangen
+
+      # Svar med flere deler – gir ett poeng per del:
+      - sitat: May the Force be with you.
+        svar:
+          Film: Star Wars
+          Karakter: Flere sier den – blant annet Han Solo
+          Skuespiller: Harrison Ford
+
+      # Lyd og video – legg filene i mappa (f.eks. «lyd/sang.mp3»):
+      # - tekst: Hvilken sang er dette?
+      #   lyd: lyd/sang.mp3
+      #   svar: ...
+
+      # Bonusspørsmål teller ikke i nummereringen og vises som «Bonus»:
+      - tekst: Hva betyr «bug»?
+        bonus: true
+        svar: En feil i et program
+        notat: Kun synlig i lærervisningen (trykk S).

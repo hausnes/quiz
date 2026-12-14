@@ -1,0 +1,197 @@
+/* ==========================================================================
+   Quizmotor – utseende
+   Tema velges med «tema:» i quiz.yml (standard | jul). Et nytt tema lages
+   ved å kopiere en av .tema-…-blokkene under og endre fargene.
+   ========================================================================== */
+
+:root {
+  --bakgrunn: #0b1026;
+  --bakgrunn-2: #162356;
+  --tekst: #eef2ff;
+  --dempet: #9aa6d1;
+  --aksent: #38e1ff;
+  --aksent-2: #ff4fd8;
+  --flate: rgba(255, 255, 255, .07);
+  --kant: rgba(255, 255, 255, .16);
+  --overskrift-font: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --tekst-font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --kode-font: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+.tema-jul {
+  --bakgrunn: #06231a;
+  --bakgrunn-2: #0f4a35;
+  --tekst: #fff8ec;
+  --dempet: #b9d3c4;
+  --aksent: #ffd166;
+  --aksent-2: #ef476f;
+  --flate: rgba(255, 255, 255, .08);
+  --kant: rgba(255, 209, 102, .35);
+  --overskrift-font: "Mountains of Christmas", "Space Grotesk", Georgia, serif;
+}
+
+/* ---------- Grunnoppsett ---------- */
+html, body { margin: 0; height: 100%; }
+body, body.reveal-viewport {
+  background: radial-gradient(ellipse at 50% 0%, var(--bakgrunn-2), var(--bakgrunn) 70%) fixed;
+  color: var(--tekst);
+  font-family: var(--tekst-font);
+}
+.reveal { color: var(--tekst); font-family: var(--tekst-font); font-size: 34px; z-index: 1; }
+.reveal .slides section { height: 100%; box-sizing: border-box; padding: 40px 60px; }
+.reveal .slides section .ramme { height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+.reveal h1, .reveal h2, .reveal h3 { font-family: var(--overskrift-font); margin: 0 0 .3em; line-height: 1.1; color: var(--tekst); }
+.reveal h1 { font-size: 2.6em; }
+.reveal h2 { font-size: 1.9em; }
+.reveal .progress { color: var(--aksent); height: 6px; }
+.reveal .controls { color: var(--aksent); }
+.reveal .slide-number { background: transparent; color: var(--dempet); font-size: 18px; }
+.reveal code { font-family: var(--kode-font); background: var(--flate); padding: .05em .3em; border-radius: 6px; }
+
+#sno { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+
+/* ---------- Tittel og runde-intro ---------- */
+.tittel, .runde-intro, .skille, .slutt { text-align: center; }
+.stort-ikon { font-size: 4.2em; line-height: 1; margin-bottom: .2em; filter: drop-shadow(0 8px 24px rgba(0,0,0,.4)); }
+.stort-ikon img { height: 1.1em; width: auto; }
+.undertittel { font-size: 1.1em; color: var(--dempet); margin: 0 0 1em; }
+.meta { display: inline-flex; gap: .6em; flex-wrap: wrap; justify-content: center; }
+.brikke {
+  display: inline-block; padding: .25em .8em; border-radius: 999px;
+  background: var(--flate); border: 1px solid var(--kant); font-size: .62em; color: var(--tekst);
+}
+.runde-nr {
+  font-size: .7em; letter-spacing: .3em; text-transform: uppercase; color: var(--aksent); font-weight: 700;
+}
+.instruks { font-size: .95em; color: var(--tekst); max-width: 28em; margin: .2em auto .8em; }
+.runde-intro .bilde { height: 230px; margin-bottom: .4em; }
+.regler { text-align: left; margin: 0 auto; max-width: 30em; font-size: .9em; }
+.regler li { margin: .35em 0; }
+
+/* ---------- Spørsmål ---------- */
+.sp-topp {
+  position: absolute; top: 26px; left: 60px; right: 60px;
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: .55em; color: var(--dempet); letter-spacing: .05em;
+}
+.sp-nr {
+  font-family: var(--overskrift-font); font-weight: 700; font-size: 1.7em; color: var(--aksent);
+}
+.sp-nr.bonus { color: var(--aksent-2); }
+.sp-bunn {
+  position: absolute; bottom: 22px; left: 60px; right: 60px; text-align: center;
+  font-size: .5em; color: var(--dempet);
+}
+.sp-innhold { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .5em; text-align: center; max-height: 560px; }
+
+.tekst { font-size: 1.15em; max-width: 30em; }
+.tekst.kort {
+  font-family: var(--overskrift-font); font-weight: 700; font-size: 3.6em; letter-spacing: .04em; line-height: 1;
+  color: var(--aksent); text-shadow: 0 6px 30px rgba(0,0,0,.35);
+}
+.tema-jul .tekst.kort { font-family: "Space Grotesk", system-ui, sans-serif; }
+
+.sitat, .strofe {
+  position: relative; max-width: 26em; margin: 0; padding: .6em 1.2em;
+  font-size: 1.25em; line-height: 1.35; font-style: italic;
+  background: var(--flate); border: 1px solid var(--kant); border-radius: 22px;
+}
+.sitat::before {
+  content: "“"; position: absolute; left: -.15em; top: -.45em; font-size: 3.4em; font-style: normal;
+  color: var(--aksent); font-family: Georgia, serif; line-height: 1;
+}
+.strofe::before, .strofe::after { content: "♪"; color: var(--aksent); font-style: normal; margin: 0 .35em; }
+
+.bilde { position: relative; height: 430px; max-width: 900px; display: flex; align-items: center; justify-content: center; overflow: hidden; border-radius: 18px; }
+.bilde img { max-height: 100%; max-width: 100%; object-fit: contain; margin: 0; transition: filter .8s, transform .8s; }
+.med-tekst .bilde { height: 340px; }
+.bildetekst { font-size: .5em; color: var(--dempet); }
+.bilde.effekt-silhuett img { filter: brightness(0) drop-shadow(0 0 1px rgba(255,255,255,.9)) drop-shadow(0 0 12px rgba(255,255,255,.35)); }
+.bilde.effekt-uskarp img { filter: blur(14px); }
+.bilde.effekt-gratone img { filter: grayscale(1) contrast(1.1); }
+.bilde.lys { background: #fff; padding: 28px; box-sizing: border-box; width: min(100%, 640px); }
+.bilde.lys img { width: 100%; height: 100%; }
+.mangler {
+  padding: 1em 2em; border: 3px dashed var(--aksent-2); border-radius: 14px; color: var(--aksent-2); font-size: .7em;
+}
+
+.kode {
+  text-align: left; font-family: var(--kode-font); font-size: .72em; line-height: 1.45;
+  background: rgba(0,0,0,.45); border: 1px solid var(--kant); border-radius: 14px; padding: .8em 1.1em;
+  margin: 0; max-width: 100%; box-shadow: none; white-space: pre; overflow: auto;
+}
+.kode code { background: none; padding: 0; }
+
+.alternativer { list-style: none; margin: .3em 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: .45em .8em; width: min(100%, 1000px); }
+.alternativer li {
+  display: flex; align-items: center; gap: .6em; text-align: left; font-size: .85em;
+  padding: .45em .8em; border-radius: 14px; background: var(--flate); border: 1px solid var(--kant);
+}
+.alternativer b {
+  flex: none; display: grid; place-items: center; width: 1.6em; height: 1.6em; border-radius: 50%;
+  background: var(--aksent); color: var(--bakgrunn); font-size: .85em;
+}
+.alternativer li.riktig { border-color: #4ade80; background: rgba(74, 222, 128, .18); }
+
+.lyd audio, .video video { max-width: 100%; }
+.video video { max-height: 400px; border-radius: 14px; }
+
+/* ---------- Fasit ---------- */
+.fasit .sp-innhold { gap: .4em; }
+.fasit .tekst.kort { font-size: 2.2em; }
+.fasit .sitat, .fasit .strofe { font-size: .95em; }
+.fasit .bilde { height: 260px; }
+.fasit .kode { font-size: .55em; }
+.fasit-to-kol { display: grid; grid-template-columns: 1fr 1.2fr; gap: 1.2em; align-items: center; }
+.fasit-to-kol .bilde { height: 380px; }
+.svar {
+  display: flex; flex-direction: column; gap: .25em; align-items: center;
+  padding: .45em 1.2em; border-radius: 18px; background: rgba(0,0,0,.25); border: 2px solid var(--aksent);
+}
+.svar-del { font-size: 1.05em; font-weight: 700; }
+.svar-del .etikett { display: inline-block; min-width: 6.5em; text-align: right; margin-right: .5em; font-weight: 400; font-size: .7em; color: var(--dempet); text-transform: uppercase; letter-spacing: .08em; }
+.svar-del.uten-etikett { font-size: 1.35em; color: var(--aksent); }
+.godta { font-size: .5em; color: var(--dempet); }
+.forklaring { font-size: .6em; color: var(--dempet); max-width: 40em; }
+.fasit-liste { text-align: left; font-size: .7em; margin: 0 auto; columns: 1; }
+.fasit-liste li { margin: .3em 0; }
+.fasit-liste .sp-ref { color: var(--dempet); }
+
+.poengtabell { margin: .5em auto 0; border-collapse: collapse; font-size: .75em; }
+.poengtabell td { padding: .25em .9em; border-bottom: 1px solid var(--kant); }
+.poengtabell td:last-child { text-align: right; font-weight: 700; color: var(--aksent); }
+.poengtabell tr.sum td { border-bottom: none; font-size: 1.15em; padding-top: .5em; }
+
+/* ---------- Feil og advarsler ---------- */
+.feilside { max-width: 760px; margin: 10vh auto; padding: 2em; font-size: 18px; line-height: 1.5; }
+.feilside h1 { font-family: var(--overskrift-font); color: var(--aksent-2); }
+.feilside pre { background: rgba(0,0,0,.4); padding: 1em; border-radius: 10px; white-space: pre-wrap; }
+.feilside a { color: var(--aksent); }
+#advarsler { position: fixed; left: 12px; bottom: 12px; z-index: 50; font: 13px/1.4 var(--tekst-font); }
+#advarsler summary { cursor: pointer; background: #b45309; color: #fff; padding: .3em .7em; border-radius: 999px; list-style: none; }
+#advarsler ul { background: #1f2937; color: #fff; margin: .4em 0 0; padding: .7em 1em .7em 2em; border-radius: 10px; max-width: 520px; max-height: 50vh; overflow: auto; }
+
+/* ---------- Svarark og fasit for utskrift (?svarark / ?fasit) ---------- */
+body.ark { background: #fff; color: #111; font: 15px/1.4 var(--tekst-font); }
+.ark main { max-width: 820px; margin: 0 auto; padding: 24px; }
+.ark h1 { font-family: var(--overskrift-font); margin: 0; font-size: 30px; }
+.ark h2 { font-size: 18px; margin: 22px 0 6px; border-bottom: 2px solid #111; padding-bottom: 3px; break-after: avoid; }
+.ark .instruks-ark { margin: 0 0 6px; color: #444; font-size: 13px; }
+.ark .navnelinje { display: flex; gap: 24px; margin: 14px 0 6px; }
+.ark .navnelinje span { flex: 1; border-bottom: 1px solid #111; padding-bottom: 2px; }
+.ark table { width: 100%; border-collapse: collapse; break-inside: auto; }
+.ark th { text-align: left; font-size: 12px; color: #555; font-weight: 600; padding: 2px 6px; }
+.ark td { border-bottom: 1px solid #999; height: 30px; padding: 2px 6px; vertical-align: bottom; }
+.ark td.nr { width: 3.5em; font-weight: 700; color: #333; }
+.ark td.poeng { width: 4em; border-left: 1px solid #ccc; text-align: center; color: #888; }
+.ark tr { break-inside: avoid; }
+.ark .fasit-ark td { height: auto; padding: 5px 6px; vertical-align: top; }
+.ark .fasit-ark .ref { color: #666; font-size: 12px; }
+.ark .verktoy { position: sticky; top: 0; background: #f3f4f6; padding: 8px 24px; display: flex; gap: 12px; align-items: center; font-size: 14px; }
+.ark .verktoy button { font: inherit; padding: 4px 14px; border-radius: 6px; border: 1px solid #999; background: #fff; cursor: pointer; }
+.ark .totalt { margin-top: 18px; text-align: right; font-weight: 700; }
+@media print {
+  .ark .verktoy { display: none; }
+  .ark main { padding: 0; max-width: none; }
+  @page { margin: 14mm; }
+}
