@@ -138,12 +138,18 @@
         return `<li${riktig ? ' class="riktig"' : ''}><b>${bokstav}</b><span>${fmt(a)}</span></li>`;
       }).join('')}</ol>`);
     }
-    if (s.lyd && !fasit) deler.push(`<div class="lyd"><audio controls preload="auto" src="${esc(s.lyd)}"></audio></div>`);
-    if (s.video && !fasit) deler.push(s.loop
-      // loop: true – spilles av automatisk, uten lyd og uten kontroller (reveal.js starter den når lysbildet vises).
-      ? `<div class="video"><video data-autoplay muted loop playsinline preload="auto" src="${esc(s.video)}"></video></div>`
-      : `<div class="video"><video controls preload="metadata" src="${esc(s.video)}"></video></div>`);
+    // Lyd og video vises også i fasiten, så klassen kan «gjenoppleve» klippene når svaret kommer.
+    if (s.lyd) deler.push(`<div class="lyd"><audio controls preload="${fasit ? 'metadata' : 'auto'}" src="${esc(s.lyd)}"></audio></div>`);
+    if (!(fasit && s.__toKol)) deler.push(videoHtml(s, { fasit }));
     return deler.filter(Boolean).join('');
+  }
+
+  function videoHtml(s, { fasit = false } = {}) {
+    if (!s.video) return '';
+    // loop: true – spilles av automatisk, uten lyd og uten kontroller (reveal.js starter den når lysbildet vises).
+    // I fasiten får løkkevideoene kontroller, så læreren kan skru på lyden eller spole.
+    if (s.loop) return `<div class="video"><video data-autoplay muted loop playsinline${fasit ? ' controls' : ''} preload="${fasit ? 'metadata' : 'auto'}" src="${esc(s.video)}"></video></div>`;
+    return `<div class="video"><video controls preload="metadata" src="${esc(s.video)}"></video></div>`;
   }
 
   const etiketter = s => s.deler.map(([k]) => k).filter(Boolean);
@@ -222,11 +228,12 @@
     return intro + r.sporsmal.map(s => {
       const topp = `<header class="sp-topp"><span>Fasit · Runde ${r.nr} · ${esc(r.tittel || '')}</span><span class="sp-nr${s.bonus ? ' bonus' : ''}">${s.bonus ? 'Bonus' : `${s.nr} / ${r.antall}`}</span></header>`;
       const forklaring = s.forklaring ? `<div class="forklaring fragment">${fmt(s.forklaring)}</div>` : '';
-      const toKol = s.bilde && (s.deler.length > 1 || s.tekst || s.sitat || s.forklaring);
+      // Bilde eller video til venstre og svaret til høyre, så alt får plass på ett lysbilde.
+      const toKol = (s.bilde || s.video) && (s.deler.length > 1 || s.tekst || s.sitat || s.forklaring);
       if (toKol) {
         const kopi = { ...s, __toKol: true };
         return `<section class="fasit">${topp}<div class="ramme"><div class="fasit-to-kol">
-          ${bildeHtml(s, { fasit: true })}
+          ${s.bilde ? bildeHtml(s, { fasit: true }) : videoHtml(s, { fasit: true })}
           <div class="sp-innhold">${innholdHtml(kopi, { fasit: true })}<div class="fragment">${svarHtml(s)}</div>${forklaring}</div>
         </div></div></section>`;
       }

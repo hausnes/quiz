@@ -144,6 +144,8 @@ body, body.reveal-viewport {
 .fasit .kode { font-size: .55em; }
 .fasit-to-kol { display: grid; grid-template-columns: 1fr 1.2fr; gap: 1.2em; align-items: center; }
 .fasit-to-kol .bilde { height: 380px; }
+.fasit-to-kol .video video { max-height: 420px; }
+.fasit .lyd audio { width: 420px; }
 .svar {
   display: flex; flex-direction: column; gap: .25em; align-items: center;
   padding: .45em 1.2em; border-radius: 18px; background: rgba(0,0,0,.25); border: 2px solid var(--aksent);
