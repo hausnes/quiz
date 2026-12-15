@@ -107,7 +107,7 @@ runder:
     sporsmal:
       - spill: Fall Guys                            # ★
         youtube: "ytsearch1:Fall Guys gameplay no commentary"
-        start: 90
+        start: 240
       - spill: Super Mario Odyssey                  # ★
         youtube: "ytsearch1:Super Mario Odyssey gameplay no commentary"
         start: 120
@@ -125,7 +125,7 @@ runder:
         start: 60
       - spill: Untitled Goose Game                  # ★★
         youtube: "ytsearch1:Untitled Goose Game gameplay no commentary"
-        start: 90
+        start: 300
       - spill: Street Fighter II                    # ★★
         youtube: "ytsearch1:Street Fighter II arcade gameplay"
         start: 60

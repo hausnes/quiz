@@ -24,13 +24,13 @@ Laget automatisk av verktoy/spillquiz.mjs. Skjermbilder, musikk og videoklipp ti
 | media/lyd-08.mp3 | ytsearch1:Halo Combat Evolved main theme (fra 0 s, 12 s) |
 | media/lyd-09.mp3 | ytsearch1:Metal Gear Solid alert sound effect (fra 0 s, 4 s) |
 | media/lyd-10.mp3 | ytsearch1:Sonic the Hedgehog Green Hill Zone theme (fra 0 s, 12 s) |
-| media/klipp-01.mp4 | ytsearch1:Fall Guys gameplay no commentary (fra 90 s, 6 s) |
+| media/klipp-01.mp4 | ytsearch1:Fall Guys gameplay no commentary (fra 240 s, 6 s) |
 | media/klipp-02.mp4 | ytsearch1:Super Mario Odyssey gameplay no commentary (fra 120 s, 6 s) |
 | media/klipp-03.mp4 | ytsearch1:Getting Over It gameplay no commentary (fra 60 s, 6 s) |
 | media/klipp-04.mp4 | ytsearch1:Geometry Dash Stereo Madness gameplay (fra 20 s, 6 s) |
 | media/klipp-05.mp4 | ytsearch1:Red Dead Redemption 2 free roam horse riding gameplay (fra 120 s, 6 s) |
 | media/klipp-06.mp4 | ytsearch1:Cuphead boss gameplay no commentary (fra 60 s, 6 s) |
-| media/klipp-07.mp4 | ytsearch1:Untitled Goose Game gameplay no commentary (fra 90 s, 6 s) |
+| media/klipp-07.mp4 | ytsearch1:Untitled Goose Game gameplay no commentary (fra 300 s, 6 s) |
 | media/klipp-08.mp4 | ytsearch1:Street Fighter II arcade gameplay (fra 60 s, 6 s) |
 | media/klipp-09.mp4 | ytsearch1:Lemmings Amiga gameplay (fra 240 s, 6 s) |
 | media/klipp-10.mp4 | ytsearch1:Katamari Damacy gameplay PS2 (fra 600 s, 6 s) |
