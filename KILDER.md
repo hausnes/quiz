@@ -17,4 +17,4 @@ Logoene er varemerker som tilhører sine eiere. De brukes her i en quiz i underv
 | spill-09.svg | Wikimedia Commons: `Valorant_logo_-_pink_color_version.svg` (beskåret til symbolet) |
 | spill-10.svg | Tegnet for denne quizen (Among Us-figur) |
 | spill-11.svg | Tegnet for denne quizen (Tetris-brikker) |
-| spill-12.svg | Wikimedia Commons: `Super_Mario_Bros._Logo.svg` |
+| spill-12.png | Skjermbilde fra Super Mario Bros. (NES, 1985), tittel- og poenglinja fjernet, skalert opp 4× |

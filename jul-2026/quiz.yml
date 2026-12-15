@@ -77,48 +77,71 @@ runder:
   # -------------------------------------------------------------------
   - tittel: Spillogoer
     ikon: 🎮
-    instruks: Hvilket spill (eller hvilken spillserie) hører logoen til?
-    poeng: 1
+    instruks: Hvilket spill (eller hvilken spillserie) hører bildet til, og hvilket år kom det (første) spillet ut? Svar innenfor ±2 år gir poeng.
+    poeng: 1          # per del av svaret – her blir det 2 poeng per spørsmål
     sporsmal:
       - bilde: bilder/spill-01.svg
-        svar: Minecraft
-        forklaring: Mojang, 2011. Verdens mestselgende spill.
+        svar:
+          Spill: Minecraft
+          Utgitt: "2011"
+        forklaring: Mojang. Første offentlige versjon kom i 2009. Verdens mestselgende spill.
       - bilde: bilder/spill-02.svg
-        svar: Mortal Kombat
-        forklaring: Dragelogoen har vært med siden det første arkadespillet i 1992.
+        svar:
+          Spill: Mortal Kombat
+          Utgitt: "1992"
+        forklaring: Dragelogoen har vært med siden det første arkadespillet.
       - bilde: bilder/spill-03.svg
         effekt: silhuett
-        svar: Overwatch
-        forklaring: Blizzard Entertainment, 2016.
+        svar:
+          Spill: Overwatch
+          Utgitt: "2016"
+        forklaring: Blizzard Entertainment. Overwatch 2 kom i 2022.
       - bilde: bilder/spill-04.png
-        svar: Fortnite
-        forklaring: Epic Games, 2017.
+        svar:
+          Spill: Fortnite
+          Utgitt: "2017"
+        forklaring: Epic Games.
       - bilde: bilder/spill-05.svg
         lys: true
-        svar: Roblox
-        forklaring: Lansert i 2006.
+        svar:
+          Spill: Roblox
+          Utgitt: "2006"
       - bilde: bilder/spill-06.svg
-        svar: Pac-Man
-        forklaring: Namco, 1980.
+        svar:
+          Spill: Pac-Man
+          Utgitt: "1980"
+        forklaring: Namco, arkadespill.
       - bilde: bilder/spill-07.png
-        svar: Pokémon
-        forklaring: Pokéballen. De første spillene kom i Japan i 1996.
+        svar:
+          Spill: Pokémon
+          Utgitt: "1996"
+        forklaring: Pokéballen. De første spillene (Red og Green) kom i Japan i 1996, i Europa i 1999.
+        godta: 1999 (Europa)
       - bilde: bilder/spill-08.svg
-        svar: The Legend of Zelda
-        forklaring: Triforce – symbolet går igjen i hele Zelda-serien siden 1986.
+        svar:
+          Spill: The Legend of Zelda
+          Utgitt: "1986"
+        forklaring: Triforce – symbolet går igjen i hele Zelda-serien.
       - bilde: bilder/spill-09.svg
-        svar: Valorant
-        forklaring: Riot Games, 2020.
+        svar:
+          Spill: Valorant
+          Utgitt: "2020"
+        forklaring: Riot Games.
       - bilde: bilder/spill-10.svg
-        svar: Among Us
-        forklaring: Innersloth, 2018. Ble enormt populært under pandemien i 2020.
+        svar:
+          Spill: Among Us
+          Utgitt: "2018"
+        forklaring: Innersloth. Ble enormt populært under pandemien i 2020.
       - bilde: bilder/spill-11.svg
-        svar: Tetris
-        forklaring: Laget av Aleksej Pajitnov i Sovjetunionen i 1984.
-      - bilde: bilder/spill-12.svg
-        effekt: uskarp
-        svar: Super Mario Bros.
-        forklaring: Nintendo, 1985.
+        svar:
+          Spill: Tetris
+          Utgitt: "1984"
+        forklaring: Laget av Aleksej Pajitnov i Sovjetunionen. Game Boy-versjonen kom i 1989.
+      - bilde: bilder/spill-12.png
+        svar:
+          Spill: Super Mario Bros.
+          Utgitt: "1985"
+        forklaring: Nintendo, NES. Mario dukket først opp i Donkey Kong (1981).
 
   # -------------------------------------------------------------------
   - tittel: Julesanger
@@ -126,10 +149,10 @@ runder:
     instruks: Hvilken julesang er strofen hentet fra?
     poeng: 1
     sporsmal:
-      - strofe: "I gave you my heart,\nbut the very next day you gave it away"
+      - strofe: "..but the very next day you gave it away"
         svar: Last Christmas
         forklaring: Wham! (1984)
-      - strofe: Fall nu neder …
+      - strofe: "Folk, fall nu neder, och hälsa glatt din frihet."
         svar: O helga natt
         forklaring: Melodi av Adolphe Adam (1847)
       - strofe: "I don't want a lot for Christmas,\nthere is just one thing I need"
@@ -143,18 +166,18 @@ runder:
       - strofe: "The boys of the NYPD choir\nwere singing «Galway Bay»"
         svar: Fairytale of New York
         forklaring: The Pogues og Kirsty MacColl (1987)
-      - strofe: med sin julegrøt, så god og søt
+      - strofe: "..med sin julegrøt, så god og søt"
         svar: På låven sitter nissen
         godta: Nissen på låven
       - strofe: "So this is Christmas,\nand what have you done?"
         svar: Happy Xmas (War Is Over)
         forklaring: John Lennon og Yoko Ono (1971)
-      - strofe: Top to toe in tailbacks …
+      - strofe: "Top to toe in tailbacks …"
         svar: Driving Home for Christmas
         forklaring: Chris Rea (1986)
-      - strofe: próspero año y felicidad
-        svar: Feliz Navidad
-        forklaring: José Feliciano (1970)
+      - strofe: "Der låg han med høy til pute,\nog gret på si ringe seng"
+        svar: Det lyser i stille grender
+        forklaring: Jakob Sande (1931)
       - strofe: "Santa, tell me if you're really there"
         svar: Santa Tell Me
         forklaring: Ariana Grande (2014)
@@ -168,23 +191,23 @@ runder:
     instruks: Hvilken film er sitatet fra, hvem sier det, og hvilken skuespiller spiller rollen?
     poeng: 1          # per del av svaret – her blir det 3 poeng per spørsmål
     sporsmal:
-      - sitat: This is my house. I have to defend it.
+      - sitat: "This is my house. I have to defend it."
         svar:
           Film: Alene hjemme (Home Alone, 1990)
           Karakter: Kevin McCallister
           Skuespiller: Macaulay Culkin
-      - sitat: The same procedure as every year, James!
+      - sitat: "The same procedure as every year, James!"
         svar:
           Film: Grevinnen og hovmesteren (Dinner for One, 1963)
           Karakter: Miss Sophie (grevinnen)
           Skuespiller: May Warden
         forklaring: Hovmesteren James spilles av Freddie Frinton. Sendes på NRK hver lille julaften.
-      - sitat: Buddy the Elf! What's your favorite color?
+      - sitat: "The best way to spread Christmas cheer is singing loud for all to hear."
         svar:
           Film: Elf (2003)
           Karakter: Buddy
           Skuespiller: Will Ferrell
-      - sitat: "Sotete kinn – men ingen feiergutt.\nHatt med fjær – men ingen skogvokter.\nArmbrøst og koger – men ingen jeger."
+      - sitat: "Aske i fjeset, men ingen feier.\nHatt med fjær, bue og pil men ingen jeger.\nKjole med slep, kantet med sølv, men ingen prinsesse."
         svar:
           Film: Tre nøtter til Askepott (1973)
           Karakter: Askepott
@@ -195,7 +218,7 @@ runder:
           Film: Grinchen (How the Grinch Stole Christmas, 2000)
           Karakter: Grinchen
           Skuespiller: Jim Carrey
-      - sitat: To me, you are perfect.
+      - sitat: "To me, you are perfect."
         svar:
           Film: Love Actually (2003)
           Karakter: Mark
@@ -207,13 +230,13 @@ runder:
           Karakter: Konduktøren
           Skuespiller: Tom Hanks
         forklaring: Tom Hanks spiller flere roller i filmen, blant annet julenissen.
-      - sitat: Now I have a machine gun. Ho-ho-ho.
+      - sitat: "Now I have a machine gun. Ho-ho-ho."
         svar:
           Film: Die Hard (1988)
           Karakter: John McClane
           Skuespiller: Bruce Willis
         forklaring: Evig diskusjon – er Die Hard en julefilm?
-      - sitat: Keep the change, ya filthy animal!
+      - sitat: "Keep the change, ya filthy animal!"
         bonus: true
         svar:
           Film: Alene hjemme (Home Alone, 1990)
