@@ -1,0 +1,975 @@
+{
+  "_media": {
+    "spill-01.jpg": "navn:Grand Theft Auto: San Andreas|https://images.igdb.com/igdb/image/upload/t_1080p/eswubyh9h3uereuyumjq.jpg",
+    "spill-02.jpg": "navn:The Legend of Zelda: Breath of the Wild|https://images.igdb.com/igdb/image/upload/t_1080p/sckj69.jpg",
+    "spill-03.jpg": "navn:Portal|https://images.igdb.com/igdb/image/upload/t_1080p/oycbiasvmiewjxncqlgd.jpg",
+    "spill-04.jpg": "navn:Stardew Valley|https://images.igdb.com/igdb/image/upload/t_1080p/rhxs1x9w5hf5kde2osf5.jpg",
+    "spill-05.jpg": "navn:Rocket League|https://images.igdb.com/igdb/image/upload/t_1080p/ipnuinh71ny8bcblibgq.jpg",
+    "spill-06.jpg": "id:673|https://images.igdb.com/igdb/image/upload/t_1080p/vv0zszxgvk4dklsz53ap.jpg",
+    "spill-07.jpg": "navn:Hollow Knight|https://images.igdb.com/igdb/image/upload/t_1080p/p3svrq6ewzxnn7p1a3v9.jpg",
+    "spill-08.jpg": "navn:Inside|https://images.igdb.com/igdb/image/upload/t_1080p/guhljbryvlqg2kn25z7r.jpg",
+    "spill-09.jpg": "navn:Celeste|https://images.igdb.com/igdb/image/upload/t_1080p/loakfrjghok9fxnh59lt.jpg",
+    "spill-10.jpg": "id:4348|https://images.igdb.com/igdb/image/upload/t_1080p/rf6blyn1rjmkdmmqtvoz.jpg",
+    "lyd-01.mp3": "ytsearch1:Super Mario Bros overworld theme NES|0|12",
+    "lyd-02.mp3": "ytsearch1:C418 Sweden Minecraft|0|12",
+    "lyd-03.mp3": "ytsearch1:Wii Sports title theme|0|12",
+    "lyd-04.mp3": "ytsearch1:Undertale Megalovania|0|12",
+    "lyd-05.mp3": "ytsearch1:Skyrim main theme Dragonborn|0|12",
+    "lyd-06.mp3": "ytsearch1:Tetris Game Boy Type A music|0|12",
+    "lyd-07.mp3": "ytsearch1:Pokemon Red Blue wild battle music|0|12",
+    "lyd-08.mp3": "ytsearch1:Halo Combat Evolved main theme|0|12",
+    "lyd-09.mp3": "ytsearch1:Metal Gear Solid alert sound effect|0|4",
+    "lyd-10.mp3": "ytsearch1:Sonic the Hedgehog Green Hill Zone theme|0|12",
+    "klipp-01.mp4": "ytsearch1:Fall Guys gameplay no commentary|90|6",
+    "klipp-02.mp4": "ytsearch1:Super Mario Odyssey gameplay no commentary|120|6",
+    "klipp-03.mp4": "ytsearch1:Getting Over It gameplay no commentary|60|6",
+    "klipp-04.mp4": "ytsearch1:Geometry Dash Stereo Madness gameplay|20|6",
+    "klipp-05.mp4": "ytsearch1:Red Dead Redemption 2 free roam horse riding gameplay|120|6",
+    "klipp-06.mp4": "ytsearch1:Cuphead boss gameplay no commentary|60|6",
+    "klipp-07.mp4": "ytsearch1:Untitled Goose Game gameplay no commentary|90|6",
+    "klipp-08.mp4": "ytsearch1:Street Fighter II arcade gameplay|60|6",
+    "klipp-09.mp4": "ytsearch1:Lemmings Amiga gameplay|240|6",
+    "klipp-10.mp4": "ytsearch1:Katamari Damacy gameplay PS2|600|6"
+  },
+  "navn:Grand Theft Auto: San Andreas": {
+    "id": 732,
+    "navn": "Grand Theft Auto: San Andreas",
+    "ar": 2004,
+    "url": "https://www.igdb.com/games/grand-theft-auto-san-andreas",
+    "utvikler": [
+      "Rockstar North"
+    ],
+    "utgiver": [
+      "Take-Two Interactive",
+      "Rockstar Games"
+    ],
+    "skjermbilder": [
+      "eswubyh9h3uereuyumjq",
+      "hircn6ewsgu70ynlzis5",
+      "scgoqj",
+      "dbbtmdz0q1536npbpr5o",
+      "scgoqf",
+      "scgoqh",
+      "scgoqk",
+      "e11zpyhhjc9qdqgrx7v0",
+      "sojdbdt93e06wojplpsj",
+      "scgoqe",
+      "scgoqg",
+      "scgoqi"
+    ],
+    "videoer": [
+      "vdlpWZpwOq0",
+      "XuUc08d7hyU",
+      "ZaqpcybxUqs"
+    ]
+  },
+  "navn:The Legend of Zelda: Breath of the Wild": {
+    "id": 7346,
+    "navn": "The Legend of Zelda: Breath of the Wild",
+    "ar": 2017,
+    "url": "https://www.igdb.com/games/the-legend-of-zelda-breath-of-the-wild",
+    "utvikler": [
+      "Nintendo EPD Production Group No. 3"
+    ],
+    "utgiver": [
+      "Nintendo"
+    ],
+    "skjermbilder": [
+      "sckj69",
+      "sckj6a",
+      "sckj6d",
+      "sckj6f",
+      "sckj6h",
+      "sckj6b",
+      "sckj6c",
+      "sckj6e",
+      "sckj6g"
+    ],
+    "videoer": [
+      "zw47_q9wbBE",
+      "Z6BeAtdoELY",
+      "1rPxiXXxftE",
+      "vDFZIUdo764",
+      "Ze05xdORvYs",
+      "WXnHc8BkZO4",
+      "ypR03D1nISA",
+      "b86D9cZPOw0"
+    ]
+  },
+  "navn:Portal": {
+    "id": 71,
+    "navn": "Portal",
+    "ar": 2007,
+    "url": "https://www.igdb.com/games/portal",
+    "utvikler": [
+      "Valve"
+    ],
+    "utgiver": [
+      "Valve",
+      "Electronic Arts"
+    ],
+    "skjermbilder": [
+      "oycbiasvmiewjxncqlgd",
+      "gdgj7p0vo52jpwoxtm3v",
+      "co2mtfe04a5iclqoo11c",
+      "hod8sle7imoqjh1zb7nj",
+      "x7pzfljardlljvtqcgv4"
+    ],
+    "videoer": [
+      "nA9ChSA6wV4"
+    ]
+  },
+  "navn:Stardew Valley": {
+    "id": 17000,
+    "navn": "Stardew Valley",
+    "ar": 2016,
+    "url": "https://www.igdb.com/games/stardew-valley",
+    "utvikler": [
+      "ConcernedApe"
+    ],
+    "utgiver": [
+      "Chucklefish Games",
+      "ConcernedApe",
+      "505 Games"
+    ],
+    "skjermbilder": [
+      "rhxs1x9w5hf5kde2osf5",
+      "iwswpvxa9ytrpk8yjcyx",
+      "sw7rtba7p1xs77klsime",
+      "ak7zmag7zztpqha1jjde",
+      "g1aakqbkp2quq0krqeky"
+    ],
+    "videoer": [
+      "ot7uXNQskhs",
+      "pHUqhYslji4",
+      "8A7A1X1TVNc",
+      "8ac2-LRIAeU"
+    ]
+  },
+  "navn:Rocket League": {
+    "id": 11198,
+    "navn": "Rocket League",
+    "ar": 2015,
+    "url": "https://www.igdb.com/games/rocket-league",
+    "utvikler": [
+      "Psyonix"
+    ],
+    "utgiver": [
+      "Psyonix"
+    ],
+    "skjermbilder": [
+      "ipnuinh71ny8bcblibgq",
+      "obxqkxqtfhpvgd4wkb24",
+      "x2ebxdsn5kfjcnjbo7q2",
+      "zbk8r9mm9bb56duk5tjp",
+      "w23nbjchdt6ulfxws9nt",
+      "ygepetru87ka9nzqowr6",
+      "k8pr0aobdo3mquapdirk",
+      "kky41w6g87pnw8omnoff",
+      "zrosrzhc8qxivegbqyl6",
+      "czksik7zl3tzb72jafhw",
+      "k1hcu9flbu0tvheine15",
+      "qehejfbfvynrmjvnmxua"
+    ],
+    "videoer": [
+      "r4iT0yZEwk8",
+      "XUETSnO-JL4",
+      "SgSX3gOrj60",
+      "7921v2ytL7M",
+      "o5YyUA525tI",
+      "GcT706B4eZI",
+      "MdBvId4DyIg",
+      "YpQCKFOTp_g",
+      "cF9Y6FgkEZs",
+      "BG5VfEybA8I"
+    ]
+  },
+  "id:673": {
+    "id": 673,
+    "navn": "Doom",
+    "ar": 1993,
+    "url": "https://www.igdb.com/games/doom",
+    "utvikler": [
+      "id Software"
+    ],
+    "utgiver": [
+      "id Software",
+      "Imagineer"
+    ],
+    "skjermbilder": [
+      "vv0zszxgvk4dklsz53ap",
+      "uolg5ypiubgnc1rtqmjx",
+      "dd82q9yh3vh10oqmvun4",
+      "dwsqh3ov6lvhlop9nphz",
+      "fcws2bjqx7rc4bigobty"
+    ],
+    "videoer": [
+      "NdYvGraluKQ"
+    ]
+  },
+  "navn:Hollow Knight": {
+    "id": 14593,
+    "navn": "Hollow Knight",
+    "ar": 2017,
+    "url": "https://www.igdb.com/games/hollow-knight",
+    "utvikler": [
+      "Team Cherry"
+    ],
+    "utgiver": [
+      "Team Cherry"
+    ],
+    "skjermbilder": [
+      "p3svrq6ewzxnn7p1a3v9",
+      "ityinxmtkakwbokpcwws",
+      "q634ullxbvipm6q6mcq9",
+      "bkgxmg2m4h8wf5g9tblh",
+      "a3f72xprqkfuqdmha5ks"
+    ],
+    "videoer": [
+      "Y2amTl5lBYM",
+      "UAO2urG23S4",
+      "kWo5g-tsBNk",
+      "0GXyV9EvB_g",
+      "U8lbFP8i730",
+      "-qVVO69Cgcs",
+      "0lp2IG35Yho"
+    ]
+  },
+  "navn:Inside": {
+    "id": 7342,
+    "navn": "Inside",
+    "ar": 2016,
+    "url": "https://www.igdb.com/games/inside",
+    "utvikler": [
+      "Playdead"
+    ],
+    "utgiver": [
+      "Playdead"
+    ],
+    "skjermbilder": [
+      "guhljbryvlqg2kn25z7r",
+      "z4fkserflyby1nv5ispe",
+      "ldbfqsvfeptbvguzaqdy",
+      "kvxijejg9ueks3fowhv3",
+      "d5989qwb1b9l3ag8n448",
+      "sz0lscqqkhsi7ceao6og",
+      "juqasfaxktobte35l2hj",
+      "wbmd7havifhasigwrfli",
+      "zevsyjjfxmbljcmfhh8k",
+      "egrvtyqlcuc8phbwhay7",
+      "ijf1mlv8dxfza2d2co1j",
+      "r8hddnknfqul63fmquqh"
+    ],
+    "videoer": [
+      "op4G1--kb-g",
+      "zX5laIHx2Oo",
+      "E0V2rPVQWfM"
+    ]
+  },
+  "navn:Celeste": {
+    "id": 26226,
+    "navn": "Celeste",
+    "ar": 2018,
+    "url": "https://www.igdb.com/games/celeste",
+    "utvikler": [
+      "Extremely OK Games"
+    ],
+    "utgiver": [
+      "Maddy Makes Games"
+    ],
+    "skjermbilder": [
+      "loakfrjghok9fxnh59lt",
+      "kzx2bmkvwre0ndfgvvho",
+      "hisxvydbpgrg9thupnlg",
+      "pr8fjt1cpd5wcwbkgd2r",
+      "scjsr7",
+      "scjsra",
+      "vqkql8qivpvzyzj2ciy3",
+      "scjsr9",
+      "scjsrd",
+      "fwjvpiu2ircdq5afkm1o",
+      "fkbchtayhzmfnljfusel",
+      "scjsre",
+      "e9lk3alqutkrciksfque",
+      "vahss8soe3tginavzmzp",
+      "zr67hixr4lsfbtg9rlwk",
+      "scjsr8",
+      "rougracf4aao1ebhxxy9",
+      "scjsrb",
+      "scjsrc",
+      "scxvzd"
+    ],
+    "videoer": [
+      "7XKSMt7NW6Q",
+      "I2sxnLe_yTk",
+      "FqBj2IGg6Uw",
+      "37njFGz8efs"
+    ]
+  },
+  "id:4348": {
+    "id": 4348,
+    "navn": "Out of This World",
+    "ar": 1991,
+    "url": "https://www.igdb.com/games/out-of-this-world",
+    "utvikler": [
+      "Delphine Software"
+    ],
+    "utgiver": [
+      "U.S. Gold",
+      "Interplay Entertainment",
+      "Delphine Software",
+      "FoxySofts"
+    ],
+    "skjermbilder": [
+      "rf6blyn1rjmkdmmqtvoz",
+      "aoz8g62besxgh4k72zqa",
+      "tun6lbhk7krkdlmojv7o",
+      "evmzr7tajfmldcvndlau",
+      "j44ckm57zdrfljdaz6mb",
+      "tb7ydy0fgfkxbk7ypioy",
+      "cku1zpsup4fuf5k09ary",
+      "p7db8sbledbfkmb3uvah",
+      "epeue7ymeofuvfobvdqo",
+      "v8wlypudqfdnjo6hffmt",
+      "voijxk779fzxrotkxf5n",
+      "zennzjpva7l5smwjdg39"
+    ],
+    "videoer": []
+  },
+  "id:358": {
+    "id": 358,
+    "navn": "Super Mario Bros.",
+    "ar": 1985,
+    "url": "https://www.igdb.com/games/super-mario-bros",
+    "utvikler": [
+      "Nintendo R&D4"
+    ],
+    "utgiver": [
+      "Playtronic",
+      "Nintendo"
+    ],
+    "skjermbilder": [
+      "sc84hp",
+      "sc84hn",
+      "sc84hl",
+      "sc84ho",
+      "sc84hm"
+    ],
+    "videoer": [
+      "sSgTB-tKrNk",
+      "K5yqXTh1IUw"
+    ]
+  },
+  "navn:Minecraft": {
+    "id": 135400,
+    "navn": "Minecraft",
+    "ar": 2016,
+    "url": "https://www.igdb.com/games/minecraft--1",
+    "utvikler": [
+      "Mojang Studios"
+    ],
+    "utgiver": [
+      "Mojang Studios"
+    ],
+    "skjermbilder": [
+      "sc8d2m",
+      "sc8d2k",
+      "sc8d2n",
+      "sc8d2p",
+      "sc8d2o",
+      "sc8d2s",
+      "sc8d2q",
+      "sc10jch",
+      "sc10jcg",
+      "scz1fr",
+      "scz1fs",
+      "scz1ft"
+    ],
+    "videoer": [
+      "5nWMr2njHiA",
+      "MmB9b5njVbA",
+      "vyr3XZrZssk",
+      "1DhWXAiNgfQ",
+      "D2Z9oKTzzrM",
+      "X-fMtNOS_gU",
+      "fHS5uRQonDc",
+      "Byy0En3tCQU",
+      "pBL7nJLH8ro"
+    ]
+  },
+  "navn:Wii Sports": {
+    "id": 2181,
+    "navn": "Wii Sports",
+    "ar": 2006,
+    "url": "https://www.igdb.com/games/wii-sports",
+    "utvikler": [
+      "Nintendo EAD Software Development Group No.2"
+    ],
+    "utgiver": [
+      "Nintendo"
+    ],
+    "skjermbilder": [
+      "ctnx7hfz4axuisfnqbtn",
+      "rlye3we1gdux9lyrdshb",
+      "xkdj61uaolc2y776qhcv",
+      "afpmqcjhc2xkq6jrwjg2",
+      "sc109dt",
+      "hufkq1xagh3e3km9ldaj",
+      "knmyii5jo5io0ojzgioi",
+      "ijzoew8gcsarppukxlno",
+      "tqabctsihjbb7muynluq",
+      "vkgwinipdszlfo1mcs2j",
+      "gkwm0ogmho4zsgsd5ozk"
+    ],
+    "videoer": [
+      "zqaPFAZS1K8"
+    ]
+  },
+  "navn:Undertale": {
+    "id": 12517,
+    "navn": "Undertale",
+    "ar": 2015,
+    "url": "https://www.igdb.com/games/undertale",
+    "utvikler": [
+      "tobyfox"
+    ],
+    "utgiver": [
+      "8-4",
+      "tobyfox"
+    ],
+    "skjermbilder": [
+      "ze8i79ycm3gyymrjvxf0",
+      "dp7ytj3ouesyoq7ddrrx",
+      "scjtta",
+      "scjtt8",
+      "tz5ypjqhppmtypognq7o",
+      "scjtt5",
+      "thidwzj4rqnuurycg3dy",
+      "njxoybaxsgaxso8qadmo",
+      "scjtt4",
+      "scjtt6",
+      "scjttd",
+      "scjtte",
+      "scjtt2",
+      "scjtt3",
+      "scjttb",
+      "scjtt7",
+      "scjttc",
+      "scjtt1",
+      "scjtt9",
+      "scjttf"
+    ],
+    "videoer": [
+      "1Hojv0m3TqA",
+      "55IA_ng9L2c",
+      "whsh2VUeO8A",
+      "fsKLv0YbAU4",
+      "AIg2hc2eYGU",
+      "ep678gvMAnw",
+      "YN49Rm7j4G4",
+      "83XM8LQu-Js",
+      "1yxade0aVqM",
+      "50UApkPtdNo",
+      "srZdDAJbHfc",
+      "308I91ljCWg",
+      "c8Tg3my3BEw",
+      "nzx599-sFLU",
+      "UMJzUIUq4ao",
+      "0hpOaayqYko",
+      "cph6XMXRKzY",
+      "9OQO4wAKZCE",
+      "ITp1Egf_jq4",
+      "h5Zh2LEwFCo"
+    ]
+  },
+  "navn:The Elder Scrolls V: Skyrim": {
+    "id": 472,
+    "navn": "The Elder Scrolls V: Skyrim",
+    "ar": 2011,
+    "url": "https://www.igdb.com/games/the-elder-scrolls-v-skyrim",
+    "utvikler": [
+      "Bethesda Game Studios"
+    ],
+    "utgiver": [
+      "Bethesda Softworks"
+    ],
+    "skjermbilder": [
+      "sctdy4",
+      "muv70yw3rds1cw8ymr5v",
+      "xzk2h41fiye7uwbhc6ub",
+      "urqw7ltwmhr39gkidsih",
+      "x5bbaqvgbpaz4hzlfeqb",
+      "t0mus35qrgclafo1ql8k",
+      "sctdy5"
+    ],
+    "videoer": [
+      "2doLV4hNMIg",
+      "TvrqsDdy2ok",
+      "6IEoZXM8WZY",
+      "482QMfHHgcY",
+      "EIIWmutIT6w",
+      "3aJ2jG1gt44",
+      "0mHGygvlKCQ",
+      "Ft9MNJxky1Y",
+      "skf7Dim1duI"
+    ]
+  },
+  "id:8197": {
+    "id": 8197,
+    "navn": "Tetris",
+    "ar": 1989,
+    "url": "https://www.igdb.com/games/tetris",
+    "utvikler": [
+      "Nintendo"
+    ],
+    "utgiver": [
+      "Nintendo",
+      "Playtronic"
+    ],
+    "skjermbilder": [
+      "scs8lx",
+      "scs8ly",
+      "scs8lz"
+    ],
+    "videoer": [
+      "rUCN84SviLc",
+      "Ql81jI4DpgQ"
+    ]
+  },
+  "id:1561": {
+    "id": 1561,
+    "navn": "Pokémon Red Version",
+    "ar": 1996,
+    "url": "https://www.igdb.com/games/pokemon-red-version",
+    "utvikler": [
+      "Game Freak"
+    ],
+    "utgiver": [
+      "Gradiente",
+      "Nintendo"
+    ],
+    "skjermbilder": [
+      "scapiq",
+      "scapit",
+      "scapis",
+      "scapip",
+      "scapir"
+    ],
+    "videoer": [
+      "WP4R-wVeT9s"
+    ]
+  },
+  "navn:Halo: Combat Evolved": {
+    "id": 740,
+    "navn": "Halo: Combat Evolved",
+    "ar": 2001,
+    "url": "https://www.igdb.com/games/halo-combat-evolved",
+    "utvikler": [
+      "Bungie"
+    ],
+    "utgiver": [
+      "Microsoft Game Studios",
+      "MacSoft Games"
+    ],
+    "skjermbilder": [
+      "exkvyg7tunws33xpqv9i",
+      "ypa0eo6w0nouqaibnwdl",
+      "azc4afiufxszg4dcgdo6",
+      "eijng8zvsqwpsggrbz5j",
+      "rimcyjzsezjx0f6swttl"
+    ],
+    "videoer": [
+      "v0kHiEME0Vk"
+    ]
+  },
+  "navn:Metal Gear Solid": {
+    "id": 375,
+    "navn": "Metal Gear Solid",
+    "ar": 1998,
+    "url": "https://www.igdb.com/games/metal-gear-solid",
+    "utvikler": [
+      "Konami Computer Entertainment Japan"
+    ],
+    "utgiver": [
+      "Konami"
+    ],
+    "skjermbilder": [
+      "scj0va",
+      "scj0v9",
+      "scj0vc",
+      "scj0vd",
+      "scj0vg",
+      "scj0vf",
+      "scj0vb",
+      "scj0ve"
+    ],
+    "videoer": [
+      "kfxmZk8PUx4",
+      "zpimCj9e8Jw",
+      "9HMoMRAPico",
+      "5SA5VVBb2bU",
+      "5ecSzNoDxuM"
+    ]
+  },
+  "navn:Sonic the Hedgehog": {
+    "id": 3192,
+    "navn": "Sonic the Hedgehog",
+    "ar": 1991,
+    "url": "https://www.igdb.com/games/sonic-the-hedgehog",
+    "utvikler": [
+      "Sonic Team"
+    ],
+    "utgiver": [
+      "Tec Toy",
+      "Sega"
+    ],
+    "skjermbilder": [
+      "xloughhv07lk08zbj1uz",
+      "sczgib",
+      "sczgic",
+      "sczgi8",
+      "sczgi9",
+      "sczgi7",
+      "beeffhg6nc1gorcnfjjx",
+      "s7yp2hdjyqldynkoktkw",
+      "eiucwjjjhuflg4clecim",
+      "sczgid",
+      "bvakqhvcg4wf0lhefzfd",
+      "sczgia"
+    ],
+    "videoer": [
+      "jR98zOj0yiw",
+      "Gsa_4s3CjmI"
+    ]
+  },
+  "navn:Fall Guys": {
+    "id": 119313,
+    "navn": "Fall Guys",
+    "ar": 2020,
+    "url": "https://www.igdb.com/games/fall-guys",
+    "utvikler": [
+      "Mediatonic"
+    ],
+    "utgiver": [
+      "Epic Games",
+      "Devolver Digital"
+    ],
+    "skjermbilder": [
+      "sc8h0y",
+      "sc8h0z",
+      "scya0y",
+      "sc8h0x",
+      "sch2zx",
+      "sch2zv",
+      "sch2zw",
+      "sc8h0w"
+    ],
+    "videoer": [
+      "2CT7eZ1ydPs",
+      "lFQLOwUNR8g",
+      "nYgeQGQsA9Y",
+      "AhotrtSZ18M",
+      "G3uUX86GIn4",
+      "PDmgvRqyhbY",
+      "s1ppcbbGNeE",
+      "gID34BkfeR0",
+      "Wj3dUvGLjNQ",
+      "GAiaXIxS_4c",
+      "NbHXx5wDv7s",
+      "Jy5X7DPoUiE",
+      "cgnygwCJtYU",
+      "bH3jJWLGOBo",
+      "Y0lK6Zh7ecA"
+    ]
+  },
+  "navn:Super Mario Odyssey": {
+    "id": 26758,
+    "navn": "Super Mario Odyssey",
+    "ar": 2017,
+    "url": "https://www.igdb.com/games/super-mario-odyssey",
+    "utvikler": [
+      "Nintendo EPD Production Group No. 8"
+    ],
+    "utgiver": [
+      "Nintendo"
+    ],
+    "skjermbilder": [
+      "kcapvog4g7ko1n21x57t",
+      "kmbewcsuuytnsxvemltw",
+      "tcgnbkmz7f0tgglfol9m",
+      "q1ydkthtdtozqzw1tr2m",
+      "hj3spi7odlvp4pfvnwtv",
+      "ovib1jmt2wcifb8vvrl9",
+      "eggangsrrexlrxekqn2f",
+      "qgcn3akcfv4rvojqdbvb",
+      "tznt5qzxdqdzqxsy1crl",
+      "equ6v5psjfdq2sepgw41",
+      "xugrhmbobkhqi2pgs0xs",
+      "sclnvf"
+    ],
+    "videoer": [
+      "_GQGUGe7kDU",
+      "f8cyFpns0IE",
+      "wGQHQc_3ycE",
+      "5kcdRBHM7kM",
+      "u6oPBIVjf8E",
+      "HPo_5QtKpSY"
+    ]
+  },
+  "navn:Getting Over It with Bennett Foddy": {
+    "id": 72373,
+    "navn": "Getting Over It with Bennett Foddy",
+    "ar": 2017,
+    "url": "https://www.igdb.com/games/getting-over-it-with-bennett-foddy",
+    "utvikler": [
+      "Bennett Foddy"
+    ],
+    "utgiver": [
+      "Humble Bundle",
+      "Zplay",
+      "Noodlecake Studios",
+      "Bennett Foddy"
+    ],
+    "skjermbilder": [
+      "scjtfo",
+      "scjtfq",
+      "scjtfm",
+      "scjtfp",
+      "scjtfs",
+      "scjtft",
+      "scjtfv",
+      "scjtfn",
+      "scjtfr",
+      "scjtfu",
+      "scjtfw",
+      "scjtfx",
+      "scjtfy",
+      "scjtfz",
+      "scjtg0",
+      "sc5qkt",
+      "sc5qkr",
+      "sc5qks",
+      "sc5qkp",
+      "sc5qkq"
+    ],
+    "videoer": [
+      "wzjuQ3K72u4",
+      "TNzaddydKzg",
+      "dvKDSyroZnE"
+    ]
+  },
+  "navn:Geometry Dash": {
+    "id": 11642,
+    "navn": "Geometry Dash",
+    "ar": 2013,
+    "url": "https://www.igdb.com/games/geometry-dash",
+    "utvikler": [
+      "RobTop Games"
+    ],
+    "utgiver": [
+      "RobTop Games"
+    ],
+    "skjermbilder": [
+      "lezbk6jackorsw2ue6bq",
+      "eucvmkx2mm2uuingzlik",
+      "scv4uc",
+      "scv4ub",
+      "scv4ua",
+      "scv4ud",
+      "ekqyadzthzzqslopm3jh",
+      "p9e3pzgkxqdognmxewgz",
+      "scpzsc",
+      "scpzsd",
+      "scpzsb",
+      "scv4uf",
+      "eihvszomecmlzjqqwfgl",
+      "ygceu5azvsw3jdbja1v0",
+      "ofkbbngt8t9bhxt00ozj",
+      "scv4ug",
+      "scv4ue"
+    ],
+    "videoer": [
+      "k90y6PIzIaE",
+      "ELeCcv11zXE",
+      "fnz9ddZjIGc"
+    ]
+  },
+  "navn:Red Dead Redemption 2": {
+    "id": 25076,
+    "navn": "Red Dead Redemption 2",
+    "ar": 2018,
+    "url": "https://www.igdb.com/games/red-dead-redemption-2",
+    "utvikler": [
+      "Rockstar Games"
+    ],
+    "utgiver": [
+      "Take-Two Interactive",
+      "Rockstar Games"
+    ],
+    "skjermbilder": [
+      "xegpfnsvlyeld0zkjnrc",
+      "kcfpf8wa8esalk0qkpo5",
+      "dorsz0jbcecmkxvzi3t8",
+      "mptosgjarjlyqxy7lqsm",
+      "sctkgq",
+      "tdxv4zzkqyjnm9pmwxw0",
+      "qg7gx276z3hsqlr9xpt6",
+      "h8f9uojkzvaau8pxsyxi",
+      "c9xalka7stjkx4mes7kp",
+      "dhw6ucx9laj5esv6rngn",
+      "x8xczj2a0y6g9rnhboko",
+      "sctkgp",
+      "banftd8fgfytbsfx6mjz",
+      "uyaminfh8sugglvt247u"
+    ],
+    "videoer": [
+      "94B-38sX5fs",
+      "HVRzx17WHVk",
+      "Dw_oH5oiUSE",
+      "iqaipBpnVRE",
+      "9_GsrTCslQ4",
+      "t5AdF4uNGus",
+      "SXvQ1nK4oxk"
+    ]
+  },
+  "navn:Cuphead": {
+    "id": 9061,
+    "navn": "Cuphead",
+    "ar": 2017,
+    "url": "https://www.igdb.com/games/cuphead",
+    "utvikler": [
+      "Studio MDHR"
+    ],
+    "utgiver": [
+      "Studio MDHR"
+    ],
+    "skjermbilder": [
+      "sqho6e7tv9verg6j1tvv",
+      "r9zt66wdgqohmhuukiir",
+      "ec5tsfhl7wjabwjnsshs",
+      "sngyjwqwzzlciy0ko0sq",
+      "eulkrcocd1zyuvvcv7k0"
+    ],
+    "videoer": [
+      "4TjUPXAn2Rg",
+      "2KaXZcjQiWc",
+      "cMt27Jk36K8",
+      "7jvRoNPBHjk",
+      "e5iGwE0XJ1s",
+      "HEMyc7qpxjQ",
+      "N5B-GlawugI",
+      "3jDZfREYppk",
+      "JvwkS900oZE",
+      "AhBIf279s80",
+      "D-1n15aIgsE"
+    ]
+  },
+  "navn:Untitled Goose Game": {
+    "id": 72813,
+    "navn": "Untitled Goose Game",
+    "ar": 2019,
+    "url": "https://www.igdb.com/games/untitled-goose-game",
+    "utvikler": [
+      "House House"
+    ],
+    "utgiver": [
+      "Panic"
+    ],
+    "skjermbilder": [
+      "sc99mo",
+      "sc99mp",
+      "scqkux",
+      "onko9hruvdv63darqinn",
+      "rb1yjogd6qpq22tozvkk",
+      "scqkuu",
+      "rnfpe6axzg2aqzk2vg6h",
+      "scqkuv",
+      "scqkuw",
+      "vvdyf9lggbg6apncx0f8",
+      "ceqverbhmvqkqtbbo5vd",
+      "scqkut"
+    ],
+    "videoer": [
+      "f0u_4rA8_9A",
+      "bqQz2mwhz_Y",
+      "wQknBJo4aBQ",
+      "5OrLdnOUEkY",
+      "HGO7vJtlX0I",
+      "nGuRBdob1kw",
+      "YRcGyzhT24g"
+    ]
+  },
+  "navn:Street Fighter II": {
+    "id": 3186,
+    "navn": "Street Fighter II",
+    "ar": 1991,
+    "url": "https://www.igdb.com/games/street-fighter-ii",
+    "utvikler": [
+      "Capcom"
+    ],
+    "utgiver": [
+      "Capcom"
+    ],
+    "skjermbilder": [
+      "pnrtjqwsjssgfpe83mjr",
+      "sc9e9y",
+      "sc9ea3",
+      "sc9e9u",
+      "sc9e9z",
+      "sc9e9x",
+      "sc9ea0",
+      "sc9ea2",
+      "sc9ea1",
+      "sc9e9v",
+      "sc9e9w"
+    ],
+    "videoer": [
+      "b5Rwk5boOpg"
+    ]
+  },
+  "navn:Lemmings": {
+    "id": 4239,
+    "navn": "Lemmings",
+    "ar": 1991,
+    "url": "https://www.igdb.com/games/lemmings",
+    "utvikler": [
+      "DMA Design"
+    ],
+    "utgiver": [
+      "Krisalis Software",
+      "Psygnosis"
+    ],
+    "skjermbilder": [
+      "sc68nd",
+      "siur6cjidmqfsfrnjwhw",
+      "sc68ne"
+    ],
+    "videoer": [
+      "JJ9CS0KUZvY"
+    ]
+  },
+  "navn:Katamari Damacy": {
+    "id": 6453,
+    "navn": "Katamari Damacy",
+    "ar": 2004,
+    "url": "https://www.igdb.com/games/katamari-damacy",
+    "utvikler": [
+      "Keita Takahashi",
+      "Now Production"
+    ],
+    "utgiver": [
+      "Namco"
+    ],
+    "skjermbilder": [
+      "zkr9mepmjy8w233yhofd",
+      "ksqanr5xcqrbzypne6s7",
+      "wm6lxwuqwg5xvenr0n5q",
+      "h8fpphgv0fugoyrsdxbh",
+      "ke5sq1meg5pdhmcrec2d"
+    ],
+    "videoer": [
+      "BAtuIRy2mL4",
+      "902rTNws7rU"
+    ]
+  }
+}

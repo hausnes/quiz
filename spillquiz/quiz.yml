@@ -1,0 +1,256 @@
+# =====================================================================
+#  LAGET AUTOMATISK fra spill.yml – ikke rediger denne fila direkte!
+#  Endre spill.yml og kjør:  node verktoy/spillquiz.mjs bygg spillquiz
+# =====================================================================
+
+tittel: Den store spillquizen
+undertittel: Skjermbilder, lyder og klipp
+ikon: 🎮
+tema: standard
+fag:
+  - IT
+beskrivelse: Tre runder med skjermbilder, spillmusikk og videoklipp. Kjenner du igjen spillet, året og selskapet?
+regler:
+  - Jobb i lag på 2–4 personer, og skriv svarene på svararket.
+  - >-
+    Hvert spørsmål gir **3 poeng**: spillets navn, utgivelsesår (±2 år) og ett av selskapene bak (utvikler eller
+    utgiver).
+  - Ingen mobiler eller PC-er – bare hodet!
+  - Alle svarene kommer **til slutt**.
+runder:
+  - tittel: Skjermbilder
+    ikon: 🖼️
+    instruks: Hvilket spill? Hvilket år (±2)? Hvem laget eller ga det ut?
+    poeng: 1
+    sporsmal:
+      - bilde: bilder/spill-01.jpg
+        svar:
+          Spill: 'Grand Theft Auto: San Andreas'
+          År: 2004 (godtar 2002–2006)
+          Selskap: Rockstar North / Take-Two Interactive / Rockstar Games
+        notat: >-
+          IGDB: https://www.igdb.com/games/grand-theft-auto-san-andreas · Utvikler: Rockstar North · Utgiver: Take-Two
+          Interactive, Rockstar Games
+      - bilde: bilder/spill-02.jpg
+        svar:
+          Spill: 'The Legend of Zelda: Breath of the Wild'
+          År: 2017 (godtar 2015–2019)
+          Selskap: Nintendo EPD Production Group No. 3 / Nintendo
+        notat: >-
+          IGDB: https://www.igdb.com/games/the-legend-of-zelda-breath-of-the-wild · Utvikler: Nintendo EPD Production
+          Group No. 3 · Utgiver: Nintendo
+      - bilde: bilder/spill-03.jpg
+        svar:
+          Spill: Portal
+          År: 2007 (godtar 2005–2009)
+          Selskap: Valve / Electronic Arts
+        notat: 'IGDB: https://www.igdb.com/games/portal · Utvikler: Valve · Utgiver: Valve, Electronic Arts'
+      - bilde: bilder/spill-04.jpg
+        svar:
+          Spill: Stardew Valley
+          År: 2016 (godtar 2014–2018)
+          Selskap: ConcernedApe / Chucklefish Games / 505 Games
+        notat: >-
+          IGDB: https://www.igdb.com/games/stardew-valley · Utvikler: ConcernedApe · Utgiver: Chucklefish Games,
+          ConcernedApe, 505 Games
+      - bilde: bilder/spill-05.jpg
+        svar:
+          Spill: Rocket League
+          År: 2015 (godtar 2013–2017)
+          Selskap: Psyonix
+        notat: 'IGDB: https://www.igdb.com/games/rocket-league · Utvikler: Psyonix · Utgiver: Psyonix'
+      - bilde: bilder/spill-06.jpg
+        svar:
+          Spill: Doom
+          År: 1993 (godtar 1991–1995)
+          Selskap: id Software / Imagineer
+        notat: 'IGDB: https://www.igdb.com/games/doom · Utvikler: id Software · Utgiver: id Software, Imagineer'
+      - bilde: bilder/spill-07.jpg
+        svar:
+          Spill: Hollow Knight
+          År: 2017 (godtar 2015–2019)
+          Selskap: Team Cherry
+        notat: 'IGDB: https://www.igdb.com/games/hollow-knight · Utvikler: Team Cherry · Utgiver: Team Cherry'
+      - bilde: bilder/spill-08.jpg
+        svar:
+          Spill: Inside
+          År: 2016 (godtar 2014–2018)
+          Selskap: Playdead
+        notat: 'IGDB: https://www.igdb.com/games/inside · Utvikler: Playdead · Utgiver: Playdead'
+      - bilde: bilder/spill-09.jpg
+        svar:
+          Spill: Celeste
+          År: 2018 (godtar 2016–2020)
+          Selskap: Extremely OK Games / Maddy Makes Games
+        notat: 'IGDB: https://www.igdb.com/games/celeste · Utvikler: Extremely OK Games · Utgiver: Maddy Makes Games'
+      - bilde: bilder/spill-10.jpg
+        svar:
+          Spill: Another World / Out of This World
+          År: 1991 (godtar 1989–1993)
+          Selskap: Delphine Software / U.S. Gold / Interplay Entertainment / FoxySofts
+        forklaring: Laget nesten alene av Éric Chahi. Kalt «Out of This World» i USA.
+        notat: >-
+          IGDB: https://www.igdb.com/games/out-of-this-world · Utvikler: Delphine Software · Utgiver: U.S. Gold,
+          Interplay Entertainment, Delphine Software, FoxySofts
+  - tittel: Lyder og musikk
+    ikon: 🎵
+    instruks: Hvilket spill? Hvilket år (±2)? Hvem laget eller ga det ut?
+    poeng: 1
+    sporsmal:
+      - lyd: media/lyd-01.mp3
+        svar:
+          Spill: Super Mario Bros.
+          År: 1985 (godtar 1983–1987)
+          Selskap: Nintendo R&D4 / Playtronic / Nintendo
+        notat: 'IGDB: https://www.igdb.com/games/super-mario-bros · Utvikler: Nintendo R&D4 · Utgiver: Playtronic, Nintendo'
+      - lyd: media/lyd-02.mp3
+        svar:
+          Spill: Minecraft
+          År: 2011 (godtar 2009–2013)
+          Selskap: Mojang Studios
+        forklaring: «Sweden» av C418. Full versjon kom i 2011, men alfaversjonen kom allerede i 2009.
+        notat: 'IGDB: https://www.igdb.com/games/minecraft--1 · Utvikler: Mojang Studios · Utgiver: Mojang Studios'
+      - lyd: media/lyd-03.mp3
+        svar:
+          Spill: Wii Sports
+          År: 2006 (godtar 2004–2008)
+          Selskap: Nintendo EAD Software Development Group No.2 / Nintendo
+        notat: >-
+          IGDB: https://www.igdb.com/games/wii-sports · Utvikler: Nintendo EAD Software Development Group No.2 ·
+          Utgiver: Nintendo
+      - lyd: media/lyd-04.mp3
+        svar:
+          Spill: Undertale
+          År: 2015 (godtar 2013–2017)
+          Selskap: tobyfox / 8-4
+        notat: 'IGDB: https://www.igdb.com/games/undertale · Utvikler: tobyfox · Utgiver: 8-4, tobyfox'
+      - lyd: media/lyd-05.mp3
+        svar:
+          Spill: 'The Elder Scrolls V: Skyrim'
+          År: 2011 (godtar 2009–2013)
+          Selskap: Bethesda Game Studios / Bethesda Softworks
+        notat: >-
+          IGDB: https://www.igdb.com/games/the-elder-scrolls-v-skyrim · Utvikler: Bethesda Game Studios · Utgiver:
+          Bethesda Softworks
+      - lyd: media/lyd-06.mp3
+        svar:
+          Spill: Tetris
+          År: 1989 (godtar 1987–1991)
+          Selskap: Nintendo
+        godta:
+          - Alexey Pajitnov
+        forklaring: >-
+          Melodien «Korobeiniki» er en russisk folkesang. Tetris ble laget av Alexey Pajitnov i 1984, men Game
+          Boy-versjonen fra 1989 gjorde den kjent.
+        notat: 'IGDB: https://www.igdb.com/games/tetris · Utvikler: Nintendo · Utgiver: Nintendo, Playtronic'
+      - lyd: media/lyd-07.mp3
+        svar:
+          Spill: Pokémon Red / Blue
+          År: 1996 (godtar 1994–1998)
+          Selskap: Game Freak / Gradiente / Nintendo
+        notat: 'IGDB: https://www.igdb.com/games/pokemon-red-version · Utvikler: Game Freak · Utgiver: Gradiente, Nintendo'
+      - lyd: media/lyd-08.mp3
+        svar:
+          Spill: 'Halo: Combat Evolved'
+          År: 2001 (godtar 1999–2003)
+          Selskap: Bungie / Microsoft Game Studios / MacSoft Games
+        notat: >-
+          IGDB: https://www.igdb.com/games/halo-combat-evolved · Utvikler: Bungie · Utgiver: Microsoft Game Studios,
+          MacSoft Games
+      - lyd: media/lyd-09.mp3
+        tekst: En lydeffekt
+        svar:
+          Spill: Metal Gear Solid
+          År: 1998 (godtar 1996–2000)
+          Selskap: Konami Computer Entertainment Japan / Konami
+        notat: >-
+          IGDB: https://www.igdb.com/games/metal-gear-solid · Utvikler: Konami Computer Entertainment Japan · Utgiver:
+          Konami
+      - lyd: media/lyd-10.mp3
+        svar:
+          Spill: Sonic the Hedgehog
+          År: 1991 (godtar 1989–1993)
+          Selskap: Sonic Team / Tec Toy / Sega
+        notat: 'IGDB: https://www.igdb.com/games/sonic-the-hedgehog · Utvikler: Sonic Team · Utgiver: Tec Toy, Sega'
+  - tittel: Videoklipp
+    ikon: 🎬
+    instruks: Hvilket spill? Hvilket år (±2)? Hvem laget eller ga det ut?
+    poeng: 1
+    sporsmal:
+      - video: media/klipp-01.mp4
+        loop: true
+        svar:
+          Spill: Fall Guys
+          År: 2020 (godtar 2018–2022)
+          Selskap: Mediatonic / Epic Games / Devolver Digital
+        notat: 'IGDB: https://www.igdb.com/games/fall-guys · Utvikler: Mediatonic · Utgiver: Epic Games, Devolver Digital'
+      - video: media/klipp-02.mp4
+        loop: true
+        svar:
+          Spill: Super Mario Odyssey
+          År: 2017 (godtar 2015–2019)
+          Selskap: Nintendo EPD Production Group No. 8 / Nintendo
+        notat: >-
+          IGDB: https://www.igdb.com/games/super-mario-odyssey · Utvikler: Nintendo EPD Production Group No. 8 ·
+          Utgiver: Nintendo
+      - video: media/klipp-03.mp4
+        loop: true
+        svar:
+          Spill: Getting Over It with Bennett Foddy
+          År: 2017 (godtar 2015–2019)
+          Selskap: Bennett Foddy / Humble Bundle / Zplay / Noodlecake Studios
+        notat: >-
+          IGDB: https://www.igdb.com/games/getting-over-it-with-bennett-foddy · Utvikler: Bennett Foddy · Utgiver:
+          Humble Bundle, Zplay, Noodlecake Studios, Bennett Foddy
+      - video: media/klipp-04.mp4
+        loop: true
+        svar:
+          Spill: Geometry Dash
+          År: 2013 (godtar 2011–2015)
+          Selskap: RobTop Games
+        notat: 'IGDB: https://www.igdb.com/games/geometry-dash · Utvikler: RobTop Games · Utgiver: RobTop Games'
+      - video: media/klipp-05.mp4
+        loop: true
+        svar:
+          Spill: Red Dead Redemption 2
+          År: 2018 (godtar 2016–2020)
+          Selskap: Rockstar Games / Take-Two Interactive
+        notat: >-
+          IGDB: https://www.igdb.com/games/red-dead-redemption-2 · Utvikler: Rockstar Games · Utgiver: Take-Two
+          Interactive, Rockstar Games
+      - video: media/klipp-06.mp4
+        loop: true
+        svar:
+          Spill: Cuphead
+          År: 2017 (godtar 2015–2019)
+          Selskap: Studio MDHR
+        notat: 'IGDB: https://www.igdb.com/games/cuphead · Utvikler: Studio MDHR · Utgiver: Studio MDHR'
+      - video: media/klipp-07.mp4
+        loop: true
+        svar:
+          Spill: Untitled Goose Game
+          År: 2019 (godtar 2017–2021)
+          Selskap: House House / Panic
+        notat: 'IGDB: https://www.igdb.com/games/untitled-goose-game · Utvikler: House House · Utgiver: Panic'
+      - video: media/klipp-08.mp4
+        loop: true
+        svar:
+          Spill: Street Fighter II
+          År: 1991 (godtar 1989–1993)
+          Selskap: Capcom
+        notat: 'IGDB: https://www.igdb.com/games/street-fighter-ii · Utvikler: Capcom · Utgiver: Capcom'
+      - video: media/klipp-09.mp4
+        loop: true
+        svar:
+          Spill: Lemmings
+          År: 1991 (godtar 1989–1993)
+          Selskap: DMA Design / Krisalis Software / Psygnosis
+        forklaring: Laget av DMA Design i Dundee – selskapet som senere ble Rockstar North og laget GTA!
+        notat: 'IGDB: https://www.igdb.com/games/lemmings · Utvikler: DMA Design · Utgiver: Krisalis Software, Psygnosis'
+      - video: media/klipp-10.mp4
+        loop: true
+        svar:
+          Spill: Katamari Damacy
+          År: 2004 (godtar 2002–2006)
+          Selskap: Keita Takahashi / Now Production / Namco
+        notat: 'IGDB: https://www.igdb.com/games/katamari-damacy · Utvikler: Keita Takahashi, Now Production · Utgiver: Namco'

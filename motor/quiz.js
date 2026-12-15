@@ -38,7 +38,7 @@
   // ---------- Les og kontroller quiz.yml ----------
   const RUNDE_FELT = ['tittel', 'ikon', 'bilde', 'instruks', 'poeng', 'sporsmal', 'fasit'];
   const SP_FELT = ['tekst', 'sitat', 'strofe', 'bilde', 'effekt', 'zoom', 'fokus', 'lys', 'bildetekst', 'kode',
-    'alternativer', 'lyd', 'video', 'svar', 'godta', 'forklaring', 'poeng', 'bonus', 'notat'];
+    'alternativer', 'lyd', 'video', 'loop', 'svar', 'godta', 'forklaring', 'poeng', 'bonus', 'notat'];
   const ALIAS = { 'spørsmål': 'sporsmal', 'spørsmal': 'sporsmal', 'sporsmål': 'sporsmal', 'spm': 'sporsmal' };
 
   function vaskNokler(obj) {
@@ -139,7 +139,10 @@
       }).join('')}</ol>`);
     }
     if (s.lyd && !fasit) deler.push(`<div class="lyd"><audio controls preload="auto" src="${esc(s.lyd)}"></audio></div>`);
-    if (s.video && !fasit) deler.push(`<div class="video"><video controls preload="metadata" src="${esc(s.video)}"></video></div>`);
+    if (s.video && !fasit) deler.push(s.loop
+      // loop: true – spilles av automatisk, uten lyd og uten kontroller (reveal.js starter den når lysbildet vises).
+      ? `<div class="video"><video data-autoplay muted loop playsinline preload="auto" src="${esc(s.video)}"></video></div>`
+      : `<div class="video"><video controls preload="metadata" src="${esc(s.video)}"></video></div>`);
     return deler.filter(Boolean).join('');
   }
 

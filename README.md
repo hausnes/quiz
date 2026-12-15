@@ -46,6 +46,7 @@ Spørsmålene nummereres automatisk, og poengene telles opp automatisk.
 | `kode` | Programkode (bruk `kode: \|` og skriv koden på linjene under). |
 | `alternativer` | Flervalg, f.eks. `[HTML, CSS, Python]`. Svaret kan være bokstaven (`C`). |
 | `lyd` / `video` | Sti til en lyd- eller videofil. |
+| `loop` | `true` gjør at videoen spilles av automatisk, uten lyd, i loop. |
 | `svar` | Svaret. Flere deler gir ett poeng per del – se under. |
 | `godta` | Andre svar som også gir poeng (vises i fasiten). |
 | `forklaring` | Ekstra info som vises i fasiten. |
@@ -87,6 +88,11 @@ Se `_mal/quiz.yml` for et eksempel på hver spørsmålstype.
    Navnet blir adressen: `hausnes.no/quiz/it2-nettverk/`.
 2. Skriv spørsmålene i `quiz.yml`, og legg bildene i `bilder/`.
 3. Legg mappenavnet til i `quizer.yml`, så kommer quizen på forsiden.
+
+## Spillquiz med skjermbilder, lyd og video
+
+`spillquiz/` lages med et eget verktøy som henter fakta og skjermbilder fra IGDB og klipper lyd og video.
+Se [verktoy/README.md](verktoy/README.md).
 
 ## Teste lokalt
 

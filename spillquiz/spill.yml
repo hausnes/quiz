@@ -1,0 +1,139 @@
+# =====================================================================
+#  SPILLQUIZ – kildefil
+#  Denne fila lager quiz.yml. Etter endringer, kjør fra rotmappa:
+#
+#      node verktoy/spillquiz.mjs bygg spillquiz
+#
+#  Felt per spill:
+#    spill:        Navnet (søkes opp på IGDB). Gir feil treff? Legg til igdb: <id>
+#    navn:         Navnet som vises i fasiten (hvis du vil ha et annet enn IGDB sitt).
+#                  – finn id med:  node verktoy/spillquiz.mjs sok "navn"
+#    skjermbilde:  Hvilket skjermbilde fra IGDB (1, 2, 3 …). Se alle med:
+#                  node verktoy/spillquiz.mjs bilder <igdb-id>
+#    bildeurl:     Bruk et annet bilde enn IGDB sine (f.eks. fra MobyGames).
+#    youtube:      Lyd/video: lenke, video-id eller «ytsearch1:søkeord» (første treff).
+#    start/lengde: Hvor klippet starter (sekunder) og hvor langt det er.
+#    år, selskap:  Overstyr det IGDB sier. godta_selskap: andre navn som gir poeng.
+#    hint:         Tekst som vises på lysbildet.
+#  Alt annet (zoom, fokus, effekt, forklaring, notat …) går rett over til quiz.yml.
+#
+#  Vanskegrad: ★ kjent  ★★ middels  ★★★ vanskelig
+# =====================================================================
+
+quiz:
+  tittel: Den store spillquizen
+  undertittel: Skjermbilder, lyder og klipp
+  ikon: 🎮
+  tema: standard
+  fag: [IT]
+  beskrivelse: Tre runder med skjermbilder, spillmusikk og videoklipp. Kjenner du igjen spillet, året og selskapet?
+  regler:
+    - Jobb i lag på 2–4 personer, og skriv svarene på svararket.
+    - "Hvert spørsmål gir **3 poeng**: spillets navn, utgivelsesår (±2 år) og ett av selskapene bak (utvikler eller utgiver)."
+    - Ingen mobiler eller PC-er – bare hodet!
+    - Alle svarene kommer **til slutt**.
+
+runder:
+
+  # -------------------------------------------------------------------
+  - tittel: Skjermbilder
+    type: bilde
+    ikon: 🖼️
+    instruks: Hvilket spill? Hvilket år (±2)? Hvem laget eller ga det ut?
+    poeng: 1
+    sporsmal:
+      - spill: "Grand Theft Auto: San Andreas"        # ★
+      - spill: "The Legend of Zelda: Breath of the Wild"  # ★
+      - spill: Portal                               # ★
+      - spill: Stardew Valley                       # ★
+      - spill: Rocket League                        # ★
+      - spill: Doom                                 # ★★
+        igdb: 673                                   # 1993-versjonen (ikke 2016)
+      - spill: Hollow Knight                        # ★★
+      - spill: Inside                               # ★★
+      - spill: Celeste                              # ★★
+      - spill: Another World                        # ★★★
+        igdb: 4348
+        navn: Another World / Out of This World
+        forklaring: Laget nesten alene av Éric Chahi. Kalt «Out of This World» i USA.
+
+  # -------------------------------------------------------------------
+  - tittel: Lyder og musikk
+    type: lyd
+    ikon: 🎵
+    instruks: Hvilket spill? Hvilket år (±2)? Hvem laget eller ga det ut?
+    poeng: 1
+    sporsmal:
+      - spill: Super Mario Bros.                    # ★
+        igdb: 358
+        youtube: "ytsearch1:Super Mario Bros overworld theme NES"
+      - spill: Minecraft                            # ★
+        youtube: "ytsearch1:C418 Sweden Minecraft"
+        år: 2011
+        forklaring: «Sweden» av C418. Full versjon kom i 2011, men alfaversjonen kom allerede i 2009.
+      - spill: Wii Sports                           # ★
+        youtube: "ytsearch1:Wii Sports title theme"
+      - spill: Undertale                            # ★
+        youtube: "ytsearch1:Undertale Megalovania"
+      - spill: "The Elder Scrolls V: Skyrim"          # ★
+        youtube: "ytsearch1:Skyrim main theme Dragonborn"
+      - spill: Tetris                               # ★ (Game Boy-versjonen)
+        igdb: 8197
+        youtube: "ytsearch1:Tetris Game Boy Type A music"
+        år: 1989
+        selskap: [Nintendo]
+        godta_selskap: [Alexey Pajitnov]
+        forklaring: Melodien «Korobeiniki» er en russisk folkesang. Tetris ble laget av Alexey Pajitnov i 1984, men Game Boy-versjonen fra 1989 gjorde den kjent.
+      - spill: Pokémon Red and Blue                 # ★★
+        igdb: 1561
+        navn: Pokémon Red / Blue
+        youtube: "ytsearch1:Pokemon Red Blue wild battle music"
+      - spill: "Halo: Combat Evolved"                 # ★★
+        youtube: "ytsearch1:Halo Combat Evolved main theme"
+      - spill: Metal Gear Solid                     # ★★★
+        youtube: "ytsearch1:Metal Gear Solid alert sound effect"
+        lengde: 4
+        hint: En lydeffekt
+      - spill: Sonic the Hedgehog                   # ★★
+        youtube: "ytsearch1:Sonic the Hedgehog Green Hill Zone theme"
+        år: 1991
+
+  # -------------------------------------------------------------------
+  - tittel: Videoklipp
+    type: video
+    ikon: 🎬
+    instruks: Hvilket spill? Hvilket år (±2)? Hvem laget eller ga det ut?
+    poeng: 1
+    sporsmal:
+      - spill: Fall Guys                            # ★
+        youtube: "ytsearch1:Fall Guys gameplay no commentary"
+        start: 90
+      - spill: Super Mario Odyssey                  # ★
+        youtube: "ytsearch1:Super Mario Odyssey gameplay no commentary"
+        start: 120
+      - spill: Getting Over It with Bennett Foddy   # ★
+        youtube: "ytsearch1:Getting Over It gameplay no commentary"
+        start: 60
+      - spill: Geometry Dash                        # ★
+        youtube: "ytsearch1:Geometry Dash Stereo Madness gameplay"
+        start: 20
+      - spill: Red Dead Redemption 2                # ★
+        youtube: "ytsearch1:Red Dead Redemption 2 free roam horse riding gameplay"
+        start: 120
+      - spill: Cuphead                              # ★★
+        youtube: "ytsearch1:Cuphead boss gameplay no commentary"
+        start: 60
+      - spill: Untitled Goose Game                  # ★★
+        youtube: "ytsearch1:Untitled Goose Game gameplay no commentary"
+        start: 90
+      - spill: Street Fighter II                    # ★★
+        youtube: "ytsearch1:Street Fighter II arcade gameplay"
+        start: 60
+        år: 1991
+      - spill: Lemmings                             # ★★★
+        youtube: "ytsearch1:Lemmings Amiga gameplay"
+        start: 240
+        forklaring: Laget av DMA Design i Dundee – selskapet som senere ble Rockstar North og laget GTA!
+      - spill: Katamari Damacy                      # ★★★
+        youtube: "ytsearch1:Katamari Damacy gameplay PS2"
+        start: 600
