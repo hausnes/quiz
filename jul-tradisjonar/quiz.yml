@@ -1,0 +1,244 @@
+# =====================================================================
+#  JULEQUIZ – NORSKE JULETRADISJONAR
+#  Slik legg du til eit spørsmål: kopier ein blokk som startar med «- »,
+#  lim han inn under dei andre i same runde og endre teksten.
+#  Innrykk (mellomrom i starten av linja) betyr noko – bruk mellomrom, ikkje tab.
+#  Kjelder for bilete, lyd og video: KILDER.md i rotmappa.
+# =====================================================================
+
+tittel: Den store juletradisjonsquizen
+undertittel: Skikkar, mat, nisser og jul ute i verda
+ikon: 🕯️
+tema: jul
+fag: [Jul]
+beskrivelse: Fire rundar om norske juletradisjonar – med bilete, lyd, video og fleirval.
+
+regler:
+  - Jobb i lag på 2–4 personar, og skriv svara på svararket.
+  - Ingen mobilar eller PC-ar – berre hovudet!
+  - Nokre spørsmål har fleire delar. Kvar del gir eitt poeng.
+  - Alle svara kjem **til slutt**.
+
+runder:
+
+  # -------------------------------------------------------------------
+  - tittel: Gamle og nye juletradisjonar
+    ikon: 🕯️
+    instruks: Svar så godt de kan!
+    poeng: 1
+    sporsmal:
+      - tekst: I mellomalderen var det påbode ved lov å brygge juleøl. Kva skjedde med ein bonde som lét vere å brygge tre år på rad?
+        alternativer:
+          - Ingenting
+          - Han måtte betale ei lita bot
+          - Han mista gard og eigedom og måtte forlate landet
+          - Han måtte gi kornet sitt til kyrkja
+        svar: C
+        forklaring: >-
+          Gulatingslova påla bonden å brygge juleøl og signe det «til takk til Kristus og Maria for godt år og fred».
+          Første gongen kosta det ei bot på tre merker. Lét han vere tre år på rad, mista han alt han åtte
+          (halvparten til kongen og halvparten til biskopen), og han måtte forlate landet.
+
+      - tekst: Kva tyder ordet «advent»?
+        alternativer: [Venting, Komme / ankomst, Lys, Fred]
+        svar: B
+        forklaring: Frå latin «adventus» – Kristi komme. Advent er dei fire søndagane før jul.
+
+      - tekst: Kva kallar vi dagane mellom jul og nyttår?
+        svar: Romjula
+
+      - tekst: Kva kallar vi den travle tida med vasking, baking og førebuingar før jul?
+        svar: Julestria
+
+      - tekst: Kva la ein tradisjonelt på golvet i stova i jula – og sov på julenatta?
+        alternativer: [Halm, Granbar, Saueskinn, Einer]
+        svar: A
+        forklaring: Julehalmen. Familien sov på golvet julenatta, og senga vart overlaten til dei døde som kom på besøk.
+
+      - tekst: Julenissen er delvis inspirert av Sankt Nikolas. Kva var han?
+        alternativer: [Konge, Biskop, Skomakar, Sjømann]
+        svar: B
+        forklaring: Biskop i Myra i dagens Tyrkia på 300-talet. Kjend for å gi gåver i løynd.
+
+      - tekst: Når vart juletreet vanleg i norske heimar?
+        alternativer: [1500-talet, 1700-talet, 1800-talet, 1950-talet]
+        svar: C
+        forklaring: Skikken kom frå Tyskland. Det første kjende juletreet i Noreg stod i Christiania på 1820-talet.
+
+      - tekst: Kva heiter denne juletrepynten?
+        bilde: bilder/bilde-01.jpg
+        svar: Julekurv
+        godta: Julehjarte / flettet hjarte
+        forklaring: Det eldste kjende fletta julehjartet vart laga av H.C. Andersen i 1860.
+
+  # -------------------------------------------------------------------
+  - tittel: Julemat
+    ikon: 🍖
+    instruks: Kva er det, og kva veit de om maten?
+    poeng: 1
+    sporsmal:
+      - tekst: Kva rett er dette, og kva tre er pinnane tradisjonelt laga av?
+        bilde: bilder/bilde-02.jpg
+        svar:
+          Rett: Pinnekjøtt
+          Tre: Bjørk
+        forklaring: Salta og tørka lammeribbe som blir dampa på bjørkepinnar. Mest vanleg på Vestlandet.
+
+      - tekst: Kva rett er dette, og kva blir fisken lagd i før han blir koka?
+        bilde: bilder/bilde-03.jpg
+        svar:
+          Rett: Lutefisk
+          Lagd i: Lut
+        forklaring: Tørrfisk som blir lagd i vatn og lut i fleire dagar. Ofte servert med bacon og ertestuing.
+
+      - tekst: Kva rett er dette?
+        bilde: bilder/bilde-04.jpg
+        svar: Smalahove
+        godta: Sauehovud
+        forklaring: Røykt og salta sauehovud – ein tradisjon særleg på Voss.
+
+      - tekst: Kva middag et flest nordmenn på julaftan?
+        alternativer: [Ribbe, Pinnekjøtt, Lutefisk, Kalkun]
+        svar: A
+        forklaring: Ribbe er klart vanlegast, pinnekjøtt er nummer to.
+
+      - tekst: «Sju slag» – kva av desse er IKKJE ei klassisk norsk julekake?
+        alternativer: [Krumkaker, Sandkaker, Goro, Kanelsnurrar]
+        svar: D
+
+      - tekst: Kva kake er dette?
+        bilde: bilder/bilde-05.jpg
+        svar: Krumkaker
+        forklaring: Blir steikt i krumkakejarn og rulla rundt ein krumkakepinne medan dei er varme.
+
+      - tekst: Kva får den som finn mandelen i grauten eller riskremen?
+        svar: Ein marsipangris
+        godta: Mandelgåve
+
+      - tekst: Kva bakverk er dette, og kva krydder gir den gule fargen?
+        bilde: bilder/bilde-06.jpg
+        svar:
+          Bakverk: Lussekatt
+          Krydder: Safran
+        forklaring: Blir baka til Luciadagen 13. desember.
+
+      - tekst: Kva heiter den varme drikken med krydder, mandlar og rosiner?
+        svar: Gløgg
+
+  # -------------------------------------------------------------------
+  - tittel: Nisser, skikkar og symbol
+    ikon: 🎅
+    instruks: Svar så godt de kan!
+    poeng: 1
+    sporsmal:
+      - tekst: Kva må fjøsnissen få på julaftan for at han ikkje skal bli sint?
+        svar: Graut med smørklatt
+        godta: Julegraut / risgraut
+        forklaring: Fekk ikkje nissen grauten sin, kunne han finne på ugagn med dyra på garden.
+
+      - tekst: Kva er dette, og kven er det til?
+        bilde: bilder/bilde-07.jpg
+        svar:
+          Namn: Julenek
+          Til: Fuglane
+        godta: Kornband (for namnet)
+
+      - tekst: Kva kallar vi det å kle seg ut og gå frå dør til dør i romjula?
+        svar: Å gå julebukk
+
+      - tekst: Kva er «oskoreia» i folketrua?
+        alternativer:
+          - Eit gammalt juleøl
+          - Ein flokk med døde eller vonde ånder som reid gjennom lufta i jula
+          - Eit lite nissehus
+          - Ein gammal julesong
+        svar: B
+        forklaring: Det var farleg å vere ute i jula. Oskoreia kunne ta med seg folk og dyr.
+
+      - tekst: Kyrkjeklokkene ringer jula inn på julaftan. Kva er klokka då?
+        lyd: media/lyd-01.mp3
+        svar: Klokka 17
+        godta: Klokka 16–18
+        forklaring: Då startar julefreden.
+
+      - tekst: Kva dato er tjuendedag jul – dagen då jula tradisjonelt er slutt?
+        svar: 13. januar
+        forklaring: Tjue dagar etter juledagen. Då vart jula «dansa ut» og juletreet kasta ut.
+
+      - tekst: Kva by har det som blir kalla verdas største pepparkakeby?
+        bilde: bilder/bilde-08.jpg
+        svar: Bergen
+        forklaring: Pepperkakebyen i Bergen har vore laga kvart år sidan 1991, med bidrag frå barnehagar, skular og bedrifter.
+
+      - tekst: Sidan 1947 har Oslo kvart år gitt eit juletre til ein by i utlandet som takk for hjelpa under andre verdskrigen. Kva by?
+        alternativer: [London, Paris, Washington, Reykjavík]
+        svar: A
+        forklaring: Treet står på Trafalgar Square.
+
+      - tekst: Julestjerna (planten) kjem opphavleg frå kva land?
+        svar: Mexico
+        forklaring: På engelsk heiter ho «poinsettia», etter den amerikanske diplomaten Joel Poinsett som tok henne med til USA.
+
+  # -------------------------------------------------------------------
+  - tittel: Lyd, video og jul ute i verda
+    ikon: 🌍
+    instruks: Lytt, sjå og svar!
+    poeng: 1
+    sporsmal:
+      - tekst: Kva heiter songen, og frå kva land kjem han?
+        lyd: media/lyd-02.mp3
+        svar:
+          Song: Glade jul
+          Land: Austerrike
+        godta: Stille natt / Silent Night / Stille Nacht
+        forklaring: Skriven i Oberndorf i 1818 av Joseph Mohr (tekst) og Franz Xaver Gruber (melodi).
+
+      - tekst: Kva ballett er musikken frå, og kven komponerte han?
+        lyd: media/lyd-03.mp3
+        svar:
+          Ballett: Nøtteknekkaren
+          Komponist: Pjotr Tsjajkovskij
+        forklaring: «Sukkerfeens dans» (1892). Den klokkeliknande lyden er ein celesta.
+
+      - tekst: Kva NRK-julekalender er dette kjenningsmelodien til?
+        lyd: media/lyd-04.mp3
+        svar: Jul i Skomakergata
+        forklaring: NRK-julekalenderen frå 1979, med Henki Kolstad som skomakar Andersen.
+
+      - tekst: Kva skikk ser du, og kva dato blir han feira?
+        video: media/klipp-01.mp4
+        loop: true
+        svar:
+          Skikk: Luciatog
+          Dato: 13. desember
+
+      - tekst: Kva norsk julefilm er dette klippet frå?
+        video: media/klipp-02.mp4
+        loop: true
+        svar: Reisen til julestjernen
+        forklaring: Filmen frå 2012 er ein ny versjon av klassikaren frå 1976, som byggjer på eit skodespel frå 1924.
+
+      - tekst: Kva norsk julefilm er dette klippet frå?
+        video: media/klipp-03.mp4
+        loop: true
+        svar: Snekker Andersen og Julenissen
+        forklaring: Film frå 2016 basert på forteljinga til Alf Prøysen.
+
+      - tekst: Kven kjem med gåver til borna i Italia 6. januar?
+        alternativer: [Befana, Sinterklaas, Ded Moroz, Julekatten]
+        svar: A
+        forklaring: Befana er ei snill heks som flyg på ein sopelime. Sinterklaas er nederlandsk, Ded Moroz russisk og Julekatten islandsk.
+
+      - tekst: Kor mange julesveinar (jólasveinar) er det på Island?
+        alternativer: ["3", "7", "13", "24"]
+        svar: C
+        forklaring: Dei kjem éin og éin dei tretten siste dagane før jul, og heiter ting som Pølsetjuven og Dørsmellaren.
+
+      - tekst: Kva land kjem adventskalenderen frå?
+        alternativer: [Tyskland, Danmark, England, USA]
+        svar: A
+
+      - tekst: Kvifor feirar vi jul på julaftan i Noreg, og ikkje på 1. juledag som i England og USA?
+        bonus: true
+        svar: Høgtida startar kvelden før
+        forklaring: I gammal tid starta ei høgtid («helg») ved solnedgang kvelden før. Derfor startar jula 24. desember om kvelden.
