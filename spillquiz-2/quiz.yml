@@ -1,0 +1,272 @@
+# =====================================================================
+#  LAGET AUTOMATISK fra spill.yml – ikke rediger denne fila direkte!
+#  Endre spill.yml og kjør:  node verktoy/spillquiz.mjs bygg spillquiz-2
+# =====================================================================
+
+tittel: Den store spillquizen 2
+undertittel: Skjermbilder, lyder og klipp – nyere spill
+ikon: 🕹️
+tema: standard
+fag:
+  - IT
+beskrivelse: >-
+  Tre nye runder med skjermbilder, spillmusikk og videoklipp fra nyere spill. Kjenner du igjen spillet, året og
+  selskapet?
+regler:
+  - Jobb i lag på 2–4 personer, og skriv svarene på svararket.
+  - >-
+    Hvert spørsmål gir **3 poeng**: spillets navn, utgivelsesår (±2 år) og ett av selskapene bak (utvikler eller
+    utgiver).
+  - Ingen mobiler eller PC-er – bare hodet!
+  - Alle svarene kommer **til slutt**.
+runder:
+  - tittel: Skjermbilder
+    ikon: 🖼️
+    instruks: Hvilket spill? Hvilket år (±2)? Hvem laget eller ga det ut?
+    poeng: 1
+    sporsmal:
+      - bilde: bilder/spill-01.jpg
+        svar:
+          Spill: Fortnite
+          År: 2017 (godtar 2015–2019)
+          Selskap: Epic Games
+        forklaring: Kom i 2017. Battle Royale-modusen ble lagt til samme høst og gjorde spillet enormt.
+        notat: 'IGDB: https://www.igdb.com/games/fortnite · Utvikler: Epic Games · Utgiver: Epic Games'
+      - bilde: bilder/spill-02.jpg
+        svar:
+          Spill: Among Us
+          År: 2018 (godtar 2016–2020)
+          Selskap: Innersloth
+        notat: 'IGDB: https://www.igdb.com/games/among-us · Utvikler: Innersloth · Utgiver: Innersloth'
+      - bilde: bilder/spill-03.jpg
+        svar:
+          Spill: The Last of Us
+          År: 2013 (godtar 2011–2015)
+          Selskap: Naughty Dog / Sony Computer Entertainment
+        notat: 'IGDB: https://www.igdb.com/games/the-last-of-us · Utvikler: Naughty Dog · Utgiver: Sony Computer Entertainment'
+      - bilde: bilder/spill-04.jpg
+        svar:
+          Spill: 'Animal Crossing: New Horizons'
+          År: 2020 (godtar 2018–2022)
+          Selskap: Nintendo EPD Production Group No. 5 / Nintendo
+        notat: >-
+          IGDB: https://www.igdb.com/games/animal-crossing-new-horizons · Utvikler: Nintendo EPD Production Group No. 5
+          · Utgiver: Nintendo
+      - bilde: bilder/spill-05.jpg
+        svar:
+          Spill: Terraria
+          År: 2011 (godtar 2009–2013)
+          Selskap: Re-Logic / Headup Games / 505 Games
+        notat: 'IGDB: https://www.igdb.com/games/terraria · Utvikler: Re-Logic · Utgiver: Headup Games, Re-Logic, 505 Games'
+      - bilde: bilder/spill-06.jpg
+        svar:
+          Spill: Ghost of Tsushima
+          År: 2020 (godtar 2018–2022)
+          Selskap: Sucker Punch Productions / Sony Interactive Entertainment
+        notat: >-
+          IGDB: https://www.igdb.com/games/ghost-of-tsushima · Utvikler: Sucker Punch Productions · Utgiver: Sony
+          Interactive Entertainment
+      - bilde: bilder/spill-07.jpg
+        svar:
+          Spill: Valorant
+          År: 2020 (godtar 2018–2022)
+          Selskap: Riot Games
+        notat: 'IGDB: https://www.igdb.com/games/valorant · Utvikler: Riot Games · Utgiver: Riot Games'
+      - bilde: bilder/spill-08.jpg
+        svar:
+          Spill: Forza Horizon 5
+          År: 2021 (godtar 2019–2023)
+          Selskap: Playground Games / Xbox Game Studios / Microsoft Corporation
+        notat: >-
+          IGDB: https://www.igdb.com/games/forza-horizon-5 · Utvikler: Playground Games · Utgiver: Xbox Game Studios,
+          Microsoft Corporation
+      - bilde: bilder/spill-09.jpg
+        svar:
+          Spill: Hades
+          År: 2020 (godtar 2018–2022)
+          Selskap: Supergiant Games / Netflix
+        notat: 'IGDB: https://www.igdb.com/games/hades--1 · Utvikler: Supergiant Games · Utgiver: Supergiant Games, Netflix'
+      - bilde: bilder/spill-10.jpg
+        svar:
+          Spill: Splatoon 3
+          År: 2022 (godtar 2020–2024)
+          Selskap: Nintendo EPD Production Group No. 5 / Nintendo
+        notat: >-
+          IGDB: https://www.igdb.com/games/splatoon-3 · Utvikler: Nintendo EPD Production Group No. 5 · Utgiver:
+          Nintendo
+  - tittel: Lyder og musikk
+    ikon: 🎵
+    instruks: Hvilket spill? Hvilket år (±2)? Hvem laget eller ga det ut?
+    poeng: 1
+    sporsmal:
+      - lyd: media/lyd-01.mp3
+        svar:
+          Spill: Subway Surfers
+          År: 2012 (godtar 2010–2014)
+          Selskap: SYBO Games / Kiloo Games
+        notat: >-
+          IGDB: https://www.igdb.com/games/subway-surfers-4d6fcdcb-3efb-487f-b301-53027dd10500 · Utvikler: SYBO Games,
+          Kiloo Games · Utgiver: Kiloo Games
+      - lyd: media/lyd-02.mp3
+        tekst: En lydeffekt
+        svar:
+          Spill: Roblox
+          År: 2006 (godtar 2004–2008)
+          Selskap: Roblox Corporation
+        forklaring: Roblox kom allerede i 2006! «Oof»-lyden ble byttet ut i 2022.
+        notat: 'IGDB: https://www.igdb.com/games/roblox · Utvikler: Roblox Corporation · Utgiver: Roblox Corporation'
+      - lyd: media/lyd-03.mp3
+        svar:
+          Spill: Marvel's Spider-Man
+          År: 2018 (godtar 2016–2020)
+          Selskap: Insomniac Games / Sony Interactive Entertainment
+        notat: >-
+          IGDB: https://www.igdb.com/games/marvels-spider-man · Utvikler: Insomniac Games · Utgiver: Sony Interactive
+          Entertainment
+      - lyd: media/lyd-04.mp3
+        svar:
+          Spill: God of War
+          År: 2018 (godtar 2016–2020)
+          Selskap: Santa Monica Studio / Sony Interactive Entertainment
+        notat: >-
+          IGDB: https://www.igdb.com/games/god-of-war--1 · Utvikler: Santa Monica Studio · Utgiver: Sony Interactive
+          Entertainment
+      - lyd: media/lyd-05.mp3
+        svar:
+          Spill: Super Smash Bros. Ultimate
+          År: 2018 (godtar 2016–2020)
+          Selskap: Sora / Bandai Namco Studios / Nintendo
+        notat: >-
+          IGDB: https://www.igdb.com/games/super-smash-bros-ultimate · Utvikler: Sora, Bandai Namco Studios · Utgiver:
+          Nintendo
+      - lyd: media/lyd-06.mp3
+        svar:
+          Spill: Five Nights at Freddy's
+          År: 2014 (godtar 2012–2016)
+          Selskap: Scottgames
+        notat: 'IGDB: https://www.igdb.com/games/five-nights-at-freddys · Utvikler: Scottgames · Utgiver: Scottgames'
+      - lyd: media/lyd-07.mp3
+        svar:
+          Spill: Brawl Stars
+          År: 2018 (godtar 2016–2020)
+          Selskap: Supercell
+        notat: 'IGDB: https://www.igdb.com/games/brawl-stars · Utvikler: Supercell · Utgiver: Supercell'
+      - lyd: media/lyd-08.mp3
+        svar:
+          Spill: Overwatch
+          År: 2016 (godtar 2014–2018)
+          Selskap: Blizzard Entertainment / Square Enix
+        notat: >-
+          IGDB: https://www.igdb.com/games/overwatch · Utvikler: Blizzard Entertainment · Utgiver: Blizzard
+          Entertainment, Square Enix
+      - lyd: media/lyd-09.mp3
+        svar:
+          Spill: Sea of Thieves
+          År: 2018 (godtar 2016–2020)
+          Selskap: Rare / Xbox Game Studios
+        notat: 'IGDB: https://www.igdb.com/games/sea-of-thieves · Utvikler: Rare · Utgiver: Xbox Game Studios'
+      - lyd: media/lyd-10.mp3
+        svar:
+          Spill: Beat Saber
+          År: 2018 (godtar 2016–2020)
+          Selskap: Beat Games / Hyperbolic Magnetism
+        notat: >-
+          IGDB: https://www.igdb.com/games/beat-saber · Utvikler: Beat Games, Hyperbolic Magnetism · Utgiver: Beat
+          Games, Hyperbolic Magnetism
+      - lyd: media/lyd-11.mp3
+        svar:
+          Spill: Gears of War
+          År: 2006 (godtar 2004–2008)
+          Selskap: Epic Games / Microsoft Game Studios
+        godta: 'Gears of War: E-Day (2026, ±2 år) – The Coalition / Xbox Game Studios'
+        forklaring: >-
+          Hovedtemaet fra det første Gears of War. Serien fortsetter i 2026 med «Gears of War: E-Day», som handler om
+          dagen da krigen startet.
+        notat: 'IGDB: https://www.igdb.com/games/gears-of-war · Utvikler: Epic Games · Utgiver: Microsoft Game Studios'
+  - tittel: Videoklipp
+    ikon: 🎬
+    instruks: Hvilket spill? Hvilket år (±2)? Hvem laget eller ga det ut?
+    poeng: 1
+    sporsmal:
+      - video: media/klipp-01.mp4
+        loop: true
+        svar:
+          Spill: Mario Kart 8 Deluxe
+          År: 2017 (godtar 2015–2019)
+          Selskap: Nintendo EPD Production Group No. 9 / Nintendo Entertainment Planning & Development / Nintendo
+        notat: >-
+          IGDB: https://www.igdb.com/games/mario-kart-8-deluxe · Utvikler: Nintendo EPD Production Group No. 9, Nintendo
+          Entertainment Planning & Development · Utgiver: Nintendo
+      - video: media/klipp-02.mp4
+        loop: true
+        svar:
+          Spill: EA Sports FC 24
+          År: 2023 (godtar 2021–2025)
+          Selskap: EA Romania / EA Vancouver / EA Sports
+        notat: 'IGDB: https://www.igdb.com/games/ea-sports-fc-24 · Utvikler: EA Romania, EA Vancouver · Utgiver: EA Sports'
+      - video: media/klipp-03.mp4
+        loop: true
+        svar:
+          Spill: Crossy Road
+          År: 2014 (godtar 2012–2016)
+          Selskap: Hipster Whale / OriginData / Yodo1 Games
+        notat: >-
+          IGDB: https://www.igdb.com/games/crossy-road · Utvikler: Hipster Whale · Utgiver: Hipster Whale, OriginData,
+          Yodo1 Games
+      - video: media/klipp-04.mp4
+        loop: true
+        svar:
+          Spill: 'Human: Fall Flat'
+          År: 2016 (godtar 2014–2018)
+          Selskap: No Brakes Games / Curve Digital / 505 Games
+        notat: >-
+          IGDB: https://www.igdb.com/games/human-fall-flat · Utvikler: No Brakes Games · Utgiver: Curve Digital, 505
+          Games
+      - video: media/klipp-05.mp4
+        loop: true
+        svar:
+          Spill: Hogwarts Legacy
+          År: 2023 (godtar 2021–2025)
+          Selskap: Avalanche Software / Warner Bros. Games
+        notat: 'IGDB: https://www.igdb.com/games/hogwarts-legacy · Utvikler: Avalanche Software · Utgiver: Warner Bros. Games'
+      - video: media/klipp-06.mp4
+        loop: true
+        svar:
+          Spill: It Takes Two
+          År: 2021 (godtar 2019–2023)
+          Selskap: Hazelight Studios / Electronic Arts
+        notat: 'IGDB: https://www.igdb.com/games/it-takes-two · Utvikler: Hazelight Studios · Utgiver: Electronic Arts'
+      - video: media/klipp-07.mp4
+        loop: true
+        svar:
+          Spill: Astro Bot
+          År: 2024 (godtar 2022–2026)
+          Selskap: Team Asobi / Sony Interactive Entertainment
+        notat: 'IGDB: https://www.igdb.com/games/astro-bot · Utvikler: Team Asobi · Utgiver: Sony Interactive Entertainment'
+      - video: media/klipp-08.mp4
+        loop: true
+        svar:
+          Spill: Luigi's Mansion 3
+          År: 2019 (godtar 2017–2021)
+          Selskap: Next Level Games / Nintendo EPD Production Group No. 6 / Nintendo
+        notat: >-
+          IGDB: https://www.igdb.com/games/luigis-mansion-3 · Utvikler: Next Level Games, Nintendo EPD Production Group
+          No. 6 · Utgiver: Nintendo
+      - video: media/klipp-09.mp4
+        loop: true
+        svar:
+          Spill: Horizon Zero Dawn
+          År: 2017 (godtar 2015–2019)
+          Selskap: Guerrilla Games / Sony Interactive Entertainment
+        notat: >-
+          IGDB: https://www.igdb.com/games/horizon-zero-dawn · Utvikler: Guerrilla Games · Utgiver: Sony Interactive
+          Entertainment
+      - video: media/klipp-10.mp4
+        loop: true
+        svar:
+          Spill: Ori and the Will of the Wisps
+          År: 2020 (godtar 2018–2022)
+          Selskap: Moon Studios / Xbox Game Studios / iam8bit
+        notat: >-
+          IGDB: https://www.igdb.com/games/ori-and-the-will-of-the-wisps · Utvikler: Moon Studios · Utgiver: Xbox Game
+          Studios, iam8bit

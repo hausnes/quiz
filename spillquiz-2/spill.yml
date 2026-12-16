@@ -1,0 +1,142 @@
+# =====================================================================
+#  SPILLQUIZ – kildefil
+#  Denne fila lager quiz.yml. Etter endringer, kjør fra rotmappa:
+#
+#      node verktoy/spillquiz.mjs bygg spillquiz-2
+#
+#  Felt per spill:
+#    spill:        Navnet (søkes opp på IGDB). Gir feil treff? Legg til igdb: <id>
+#    navn:         Navnet som vises i fasiten (hvis du vil ha et annet enn IGDB sitt).
+#                  – finn id med:  node verktoy/spillquiz.mjs sok "navn"
+#    skjermbilde:  Hvilket skjermbilde fra IGDB (1, 2, 3 …). Se alle med:
+#                  node verktoy/spillquiz.mjs bilder <igdb-id>
+#    bildeurl:     Bruk et annet bilde enn IGDB sine (f.eks. fra MobyGames).
+#    youtube:      Lyd/video: lenke, video-id eller «ytsearch1:søkeord» (første treff).
+#    start/lengde: Hvor klippet starter (sekunder) og hvor langt det er.
+#    år, selskap:  Overstyr det IGDB sier. godta_selskap: andre navn som gir poeng.
+#    hint:         Tekst som vises på lysbildet.
+#  Alt annet (zoom, fokus, effekt, forklaring, notat …) går rett over til quiz.yml.
+#
+#  Vanskegrad: ★ kjent  ★★ middels  ★★★ vanskelig
+# =====================================================================
+
+quiz:
+  tittel: Den store spillquizen 2
+  undertittel: Skjermbilder, lyder og klipp – nyere spill
+  ikon: 🕹️
+  tema: standard
+  fag: [IT]
+  beskrivelse: Tre nye runder med skjermbilder, spillmusikk og videoklipp fra nyere spill. Kjenner du igjen spillet, året og selskapet?
+  regler:
+    - Jobb i lag på 2–4 personer, og skriv svarene på svararket.
+    - "Hvert spørsmål gir **3 poeng**: spillets navn, utgivelsesår (±2 år) og ett av selskapene bak (utvikler eller utgiver)."
+    - Ingen mobiler eller PC-er – bare hodet!
+    - Alle svarene kommer **til slutt**.
+
+runder:
+
+  # -------------------------------------------------------------------
+  - tittel: Skjermbilder
+    type: bilde
+    ikon: 🖼️
+    instruks: Hvilket spill? Hvilket år (±2)? Hvem laget eller ga det ut?
+    poeng: 1
+    sporsmal:
+      - spill: Fortnite                             # ★
+        igdb: 1905
+        skjermbilde: 4
+        år: 2017
+        forklaring: Kom i 2017. Battle Royale-modusen ble lagt til samme høst og gjorde spillet enormt.
+      - spill: Among Us                             # ★
+        skjermbilde: 4
+      - spill: The Last of Us                       # ★★
+        igdb: 1009
+      - spill: "Animal Crossing: New Horizons"       # ★
+      - spill: Terraria                             # ★★
+      - spill: Ghost of Tsushima                    # ★★
+      - spill: Valorant                             # ★★
+      - spill: Forza Horizon 5                      # ★★
+      - spill: Hades                                # ★★★
+        igdb: 113112
+      - spill: Splatoon 3                           # ★★
+
+  # -------------------------------------------------------------------
+  - tittel: Lyder og musikk
+    type: lyd
+    ikon: 🎵
+    instruks: Hvilket spill? Hvilket år (±2)? Hvem laget eller ga det ut?
+    poeng: 1
+    sporsmal:
+      - spill: Subway Surfers                       # ★
+        igdb: 6166
+        youtube: "ytsearch1:Subway Surfers main theme"
+      - spill: Roblox                               # ★
+        igdb: 17269
+        youtube: "ytsearch1:Roblox oof death sound effect"
+        lengde: 3
+        hint: En lydeffekt
+        forklaring: Roblox kom allerede i 2006! «Oof»-lyden ble byttet ut i 2022.
+      - spill: "Marvel's Spider-Man"                 # ★★
+        youtube: "ytsearch1:Marvel's Spider-Man PS4 main theme"
+      - spill: God of War                           # ★★
+        youtube: "ytsearch1:God of War 2018 main theme Bear McCreary"
+        år: 2018
+      - spill: Super Smash Bros. Ultimate           # ★★
+        youtube: "ytsearch1:Super Smash Bros Ultimate Lifelight"
+      - spill: "Five Nights at Freddy's"             # ★★
+        youtube: "ytsearch1:Five Nights at Freddy's music box Toreador March"
+      - spill: Brawl Stars                          # ★
+        youtube: "ytsearch1:Brawl Stars menu theme"
+      - spill: Overwatch                            # ★★
+        igdb: 8173
+        youtube: "ytsearch1:Overwatch main theme"
+      - spill: Sea of Thieves                       # ★★★
+        youtube: "ytsearch1:Sea of Thieves main theme"
+      - spill: Beat Saber                           # ★★★
+        youtube: "ytsearch1:Beat Saber $100 Bills"
+      - spill: Gears of War                         # ★★
+        igdb: 547
+        youtube: DtLFNNPafqg                        # Kevin Riepl – Main Theme (originalen, Xbox 360)
+        start: 56
+        lengde: 15
+        godta: "Gears of War: E-Day (2026, ±2 år) – The Coalition / Xbox Game Studios"
+        forklaring: "Hovedtemaet fra det første Gears of War. Serien fortsetter i 2026 med «Gears of War: E-Day», som handler om dagen da krigen startet."
+
+  # -------------------------------------------------------------------
+  - tittel: Videoklipp
+    type: video
+    ikon: 🎬
+    instruks: Hvilket spill? Hvilket år (±2)? Hvem laget eller ga det ut?
+    poeng: 1
+    sporsmal:
+      - spill: Mario Kart 8 Deluxe                  # ★
+        youtube: "ytsearch1:Mario Kart 8 Deluxe gameplay no commentary"
+        start: 120
+      - spill: EA Sports FC 24                      # ★
+        igdb: 256092
+        youtube: "ytsearch1:EA Sports FC 24 gameplay no commentary"
+        start: 600
+      - spill: Crossy Road                          # ★
+        youtube: "ytsearch1:Crossy Road gameplay"
+        start: 300
+      - spill: "Human: Fall Flat"                    # ★★
+        youtube: "ytsearch1:Human Fall Flat gameplay no commentary"
+        start: 1800
+      - spill: Hogwarts Legacy                      # ★★
+        youtube: "ytsearch1:Hogwarts Legacy gameplay no commentary"
+        start: 21600
+      - spill: It Takes Two                         # ★★
+        youtube: "ytsearch1:It Takes Two gameplay no commentary"
+        start: 12000
+      - spill: Astro Bot                            # ★★
+        youtube: "ytsearch1:Astro Bot PS5 2024 gameplay no commentary"
+        start: 3600
+      - spill: "Luigi's Mansion 3"                   # ★★
+        youtube: "ytsearch1:Luigi's Mansion 3 gameplay no commentary"
+        start: 1200
+      - spill: Horizon Zero Dawn                    # ★★
+        youtube: "ytsearch1:Horizon Zero Dawn gameplay no commentary"
+        start: 7200
+      - spill: Ori and the Will of the Wisps        # ★★★
+        youtube: "ytsearch1:Ori and the Will of the Wisps gameplay no commentary"
+        start: 19800

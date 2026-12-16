@@ -1,0 +1,1054 @@
+{
+  "_media": {
+    "spill-01.jpg": "id:1905|https://images.igdb.com/igdb/image/upload/t_1080p/sc105bt.jpg",
+    "spill-02.jpg": "navn:Among Us|https://images.igdb.com/igdb/image/upload/t_1080p/sceeq5.jpg",
+    "spill-03.jpg": "id:1009|https://images.igdb.com/igdb/image/upload/t_1080p/scxnly.jpg",
+    "spill-04.jpg": "navn:Animal Crossing: New Horizons|https://images.igdb.com/igdb/image/upload/t_1080p/sctl7m.jpg",
+    "spill-05.jpg": "navn:Terraria|https://images.igdb.com/igdb/image/upload/t_1080p/scljrg.jpg",
+    "spill-06.jpg": "navn:Ghost of Tsushima|https://images.igdb.com/igdb/image/upload/t_1080p/heyxlphesv7cpuml9ids.jpg",
+    "spill-07.jpg": "navn:Valorant|https://images.igdb.com/igdb/image/upload/t_1080p/scybc3.jpg",
+    "spill-08.jpg": "navn:Forza Horizon 5|https://images.igdb.com/igdb/image/upload/t_1080p/scahho.jpg",
+    "spill-09.jpg": "id:113112|https://images.igdb.com/igdb/image/upload/t_1080p/sc8lik.jpg",
+    "spill-10.jpg": "navn:Splatoon 3|https://images.igdb.com/igdb/image/upload/t_1080p/sc9284.jpg",
+    "lyd-01.mp3": "ytsearch1:Subway Surfers main theme|0|12",
+    "lyd-02.mp3": "ytsearch1:Roblox oof death sound effect|0|3",
+    "lyd-03.mp3": "ytsearch1:Marvel's Spider-Man PS4 main theme|0|12",
+    "lyd-04.mp3": "ytsearch1:God of War 2018 main theme Bear McCreary|0|12",
+    "lyd-05.mp3": "ytsearch1:Super Smash Bros Ultimate Lifelight|0|12",
+    "lyd-06.mp3": "ytsearch1:Five Nights at Freddy's music box Toreador March|0|12",
+    "lyd-07.mp3": "ytsearch1:Brawl Stars menu theme|0|12",
+    "lyd-08.mp3": "ytsearch1:Overwatch main theme|0|12",
+    "lyd-09.mp3": "ytsearch1:Sea of Thieves main theme|0|12",
+    "lyd-10.mp3": "ytsearch1:Beat Saber $100 Bills|0|12",
+    "lyd-11.mp3": "https://www.youtube.com/watch?v=DtLFNNPafqg|56|15",
+    "klipp-01.mp4": "ytsearch1:Mario Kart 8 Deluxe gameplay no commentary|120|6",
+    "klipp-02.mp4": "ytsearch1:EA Sports FC 24 gameplay no commentary|600|6",
+    "klipp-03.mp4": "ytsearch1:Crossy Road gameplay|300|6",
+    "klipp-04.mp4": "ytsearch1:Human Fall Flat gameplay no commentary|1800|6",
+    "klipp-05.mp4": "ytsearch1:Hogwarts Legacy gameplay no commentary|21600|6",
+    "klipp-06.mp4": "ytsearch1:It Takes Two gameplay no commentary|12000|6",
+    "klipp-07.mp4": "ytsearch1:Astro Bot PS5 2024 gameplay no commentary|3600|6",
+    "klipp-08.mp4": "ytsearch1:Luigi's Mansion 3 gameplay no commentary|1200|6",
+    "klipp-09.mp4": "ytsearch1:Horizon Zero Dawn gameplay no commentary|7200|6",
+    "klipp-10.mp4": "ytsearch1:Ori and the Will of the Wisps gameplay no commentary|19800|6"
+  },
+  "id:1905": {
+    "id": 1905,
+    "navn": "Fortnite",
+    "ar": 2020,
+    "url": "https://www.igdb.com/games/fortnite",
+    "utvikler": [
+      "Epic Games"
+    ],
+    "utgiver": [
+      "Epic Games"
+    ],
+    "skjermbilder": [
+      "sc105bo",
+      "scvtmq",
+      "scvtms",
+      "sc105bt",
+      "sc105br",
+      "scvtmw",
+      "sc105bs",
+      "sc105bq",
+      "scvtmt",
+      "scvtmv",
+      "sc105bu",
+      "scvtmr",
+      "sc105bp"
+    ],
+    "videoer": [
+      "2GSfjeYVpkQ",
+      "Gq2GZCc1K2k",
+      "qG-8ry32yvc",
+      "Dk56OpKuFts",
+      "ldr0bg3S6MY",
+      "d9gRvP9daPg",
+      "3KgmY5NrEzU",
+      "H-sFdMgJ93M",
+      "xYKt-HRalUU",
+      "_0VdUBtrcdA",
+      "WMeHjYlRi14",
+      "B3z1Gkud9Cc",
+      "2rB675svEGA"
+    ]
+  },
+  "navn:Among Us": {
+    "id": 111469,
+    "navn": "Among Us",
+    "ar": 2018,
+    "url": "https://www.igdb.com/games/among-us",
+    "utvikler": [
+      "Innersloth"
+    ],
+    "utgiver": [
+      "Innersloth"
+    ],
+    "skjermbilder": [
+      "sceeq2",
+      "sceeq3",
+      "sceeq4",
+      "sceeq5",
+      "scmrof",
+      "sceeq7",
+      "sceeq6",
+      "sceeq8",
+      "scmroc",
+      "scmrod",
+      "scmroe"
+    ],
+    "videoer": [
+      "sYvKjZKunyo",
+      "ZHhk0dDJwBM",
+      "rx1IIEwwX_g",
+      "ixfokUG711U",
+      "shX9aZH1bjs",
+      "st6YX5knE44",
+      "JpalSQkmp2g",
+      "TJ7lF3MDTsQ",
+      "bqibX3lW6_4",
+      "m4smMkGbhHw",
+      "TsIZD1ic2Dg"
+    ]
+  },
+  "id:1009": {
+    "id": 1009,
+    "navn": "The Last of Us",
+    "ar": 2013,
+    "url": "https://www.igdb.com/games/the-last-of-us",
+    "utvikler": [
+      "Naughty Dog"
+    ],
+    "utgiver": [
+      "Sony Computer Entertainment"
+    ],
+    "skjermbilder": [
+      "scxnly",
+      "scxnlz",
+      "scxnm0",
+      "scxnm1",
+      "scxnm2",
+      "scxnm3",
+      "scxnm4"
+    ],
+    "videoer": [
+      "fxeNaDjU7sw",
+      "0hUN_2vS8Ic",
+      "0a4IRU2h2N8",
+      "uaQQJwZpswQ",
+      "PTTvQf5BRPw",
+      "UBshR1qD3oU",
+      "M5y03s0-Bbk",
+      "LH18nGoIUKo",
+      "OQpdSVF_k_w",
+      "8ZYkj0glnqs"
+    ]
+  },
+  "navn:Animal Crossing: New Horizons": {
+    "id": 109462,
+    "navn": "Animal Crossing: New Horizons",
+    "ar": 2020,
+    "url": "https://www.igdb.com/games/animal-crossing-new-horizons",
+    "utvikler": [
+      "Nintendo EPD Production Group No. 5"
+    ],
+    "utgiver": [
+      "Nintendo"
+    ],
+    "skjermbilder": [
+      "sctl7m",
+      "sctl7n",
+      "sctl7o",
+      "sc836w",
+      "sc89a2",
+      "sc836u",
+      "sc836x",
+      "sc836v",
+      "sc836y",
+      "sc6lt7",
+      "sc6lt8",
+      "sc836s",
+      "sc836t"
+    ],
+    "videoer": [
+      "dEh3MPy4GAU",
+      "9C5Lu4Ripco",
+      "u9TY741PSh8",
+      "_3YNL0OWio0",
+      "KpZyexo-ziA",
+      "aIDu18n3umY",
+      "8AkEFot5UF0"
+    ]
+  },
+  "navn:Terraria": {
+    "id": 1879,
+    "navn": "Terraria",
+    "ar": 2011,
+    "url": "https://www.igdb.com/games/terraria",
+    "utvikler": [
+      "Re-Logic"
+    ],
+    "utgiver": [
+      "Headup Games",
+      "Re-Logic",
+      "505 Games"
+    ],
+    "skjermbilder": [
+      "scljrg",
+      "scljrs",
+      "scljrh",
+      "scljri",
+      "scljrk",
+      "scljrm",
+      "scljro",
+      "scljrt",
+      "scljrj",
+      "scljrp",
+      "scljru",
+      "scljry",
+      "scljrl",
+      "scljrn",
+      "scljrq",
+      "scljrr",
+      "scljrv",
+      "scljrw",
+      "scljrx"
+    ],
+    "videoer": [
+      "w7uOhFTrrq0",
+      "cV3Cfed4RBU",
+      "E0scnF8pXfU",
+      "H77Zfzy4LWw",
+      "-nXdtDgpPeE",
+      "hg2A2dTQjAw",
+      "HHNLfxBxcvo"
+    ]
+  },
+  "navn:Ghost of Tsushima": {
+    "id": 75235,
+    "navn": "Ghost of Tsushima",
+    "ar": 2020,
+    "url": "https://www.igdb.com/games/ghost-of-tsushima",
+    "utvikler": [
+      "Sucker Punch Productions"
+    ],
+    "utgiver": [
+      "Sony Interactive Entertainment"
+    ],
+    "skjermbilder": [
+      "heyxlphesv7cpuml9ids",
+      "towtfurjgbucvoafbaq9",
+      "tpgj7ycwworclmurbw0h",
+      "zwcxfagpos7elct133ip",
+      "ctzhlbj69v5epi2r9l4h",
+      "dnvj1xmm95eloumjv6q5",
+      "lykfms7zl20y2wlkaji7",
+      "opsy0q92riwnnsmvumja",
+      "zchu45pjxufkppw5veux",
+      "hcfpcjiout0cmtttfj5z",
+      "lffd1zevma6zyflxgojh",
+      "ob4pm8jmsutkttmdm5ys"
+    ],
+    "videoer": [
+      "k3CqzUCNDjU",
+      "Zbq7BnsQhrw",
+      "rTNfgIAi3pY",
+      "Ur0pQblaZcE",
+      "MamonBeCaAQ",
+      "f_e-yPeD1sM"
+    ]
+  },
+  "navn:Valorant": {
+    "id": 126459,
+    "navn": "Valorant",
+    "ar": 2020,
+    "url": "https://www.igdb.com/games/valorant",
+    "utvikler": [
+      "Riot Games"
+    ],
+    "utgiver": [
+      "Riot Games"
+    ],
+    "skjermbilder": [
+      "scybc3",
+      "scybc4",
+      "scybc5",
+      "scybc6"
+    ],
+    "videoer": [
+      "g8amyzDHOKw",
+      "e_E9W2vsRbQ",
+      "4iGU6PctOBg",
+      "qqVvNWBDjA4",
+      "6U7nx6p0P_M",
+      "njK6KgRNr2k",
+      "dRuRID5JoQY",
+      "BEpcN-eE8ms",
+      "jaUJO3uAu5s",
+      "mdVGu6Cxtj0",
+      "F5qEtdVtsvo",
+      "UK7Tdob8HQw",
+      "kmfok5MtWkI",
+      "GAkFklRvhjU",
+      "QbQk_7sFec4",
+      "FUoqAn5T4h4",
+      "Z7aMCp9RCbk",
+      "Sb22sSA7oTE",
+      "UMzKD73cs3c",
+      "dtx8CgjRmqE",
+      "WyYiVdNhTE0"
+    ]
+  },
+  "navn:Forza Horizon 5": {
+    "id": 141503,
+    "navn": "Forza Horizon 5",
+    "ar": 2021,
+    "url": "https://www.igdb.com/games/forza-horizon-5",
+    "utvikler": [
+      "Playground Games"
+    ],
+    "utgiver": [
+      "Xbox Game Studios",
+      "Microsoft Corporation"
+    ],
+    "skjermbilder": [
+      "scahho",
+      "scahhr",
+      "scahhk",
+      "sctdze",
+      "scu1yx",
+      "scahhq",
+      "scahhn",
+      "sctdzh",
+      "scahhj",
+      "scahhm",
+      "scbtkx",
+      "sctdzg",
+      "scahhs",
+      "scahhl",
+      "scahhp",
+      "scahhi",
+      "sctdzi",
+      "scu1yv",
+      "scu1yw",
+      "sctdzj"
+    ],
+    "videoer": [
+      "7fytkGUU7jk",
+      "FYH9n37B7Yw",
+      "eitSF5rVAOI",
+      "d_20X1YM28U",
+      "CPgUk3NZcbI",
+      "W-SpP-Z0Uu8"
+    ]
+  },
+  "id:113112": {
+    "id": 113112,
+    "navn": "Hades",
+    "ar": 2020,
+    "url": "https://www.igdb.com/games/hades--1",
+    "utvikler": [
+      "Supergiant Games"
+    ],
+    "utgiver": [
+      "Supergiant Games",
+      "Netflix"
+    ],
+    "skjermbilder": [
+      "sc8lik",
+      "sc8lim",
+      "sc8lij",
+      "sc8lil",
+      "sc8lin",
+      "sc5r7z",
+      "sc5r7x",
+      "sc8lio",
+      "sc5r7v",
+      "sc5r7y"
+    ],
+    "videoer": [
+      "YZZFlcE0fWE",
+      "sr__hTXlDZk",
+      "593xCDfumN0",
+      "Bz8l935Bv0Y"
+    ]
+  },
+  "navn:Splatoon 3": {
+    "id": 143613,
+    "navn": "Splatoon 3",
+    "ar": 2022,
+    "url": "https://www.igdb.com/games/splatoon-3",
+    "utvikler": [
+      "Nintendo EPD Production Group No. 5"
+    ],
+    "utgiver": [
+      "Nintendo"
+    ],
+    "skjermbilder": [
+      "sc9284",
+      "sc9285",
+      "sc9283",
+      "sc9286",
+      "sc9287"
+    ],
+    "videoer": [
+      "GUYDXVDLmns",
+      "b-Djf0ds_bA",
+      "Z4ngPsn5d5A",
+      "Rkz-PjCQjWk"
+    ]
+  },
+  "id:6166": {
+    "id": 6166,
+    "navn": "Subway Surfers",
+    "ar": 2012,
+    "url": "https://www.igdb.com/games/subway-surfers-4d6fcdcb-3efb-487f-b301-53027dd10500",
+    "utvikler": [
+      "SYBO Games",
+      "Kiloo Games"
+    ],
+    "utgiver": [
+      "Kiloo Games"
+    ],
+    "skjermbilder": [
+      "fpmiv0o0msdavudwlam6",
+      "sih37ylx9vgv9hsj1qy2",
+      "q906vqkwrvi1xlvd93jx",
+      "xcqozjcbcyobradt4jdk",
+      "ifdne2qq4xetjm5jukjz",
+      "iomdq8onbilznzguhomz",
+      "fgxqmjourxliudayyuiv",
+      "t0zrutbemseioxlacrcj",
+      "hbxmh8wtmrzhvt98fdu2",
+      "dfflwdp0njzqi2cdo2t2",
+      "ctisrzsdwuv2w0u37m0y",
+      "guzaaomg6mmvmy2gtdyp"
+    ],
+    "videoer": [
+      "nuK_A073xJ8",
+      "tYysQOHTimo"
+    ]
+  },
+  "id:17269": {
+    "id": 17269,
+    "navn": "Roblox",
+    "ar": 2006,
+    "url": "https://www.igdb.com/games/roblox",
+    "utvikler": [
+      "Roblox Corporation"
+    ],
+    "utgiver": [
+      "Roblox Corporation"
+    ],
+    "skjermbilder": [
+      "scyxw8",
+      "scyxw9",
+      "scyxwa",
+      "scyxwb",
+      "scyxwc",
+      "scyxwd",
+      "scyxwe",
+      "sc12f2b",
+      "sc12f2c"
+    ],
+    "videoer": [
+      "_EPelwsaF9E",
+      "eiv-E5GDGQs",
+      "sme76WoJ_-U",
+      "eAvXhNlO-rA",
+      "RgQF30fnFZ0",
+      "DZo6u0c7DWk",
+      "bzXzGMbdQfY"
+    ]
+  },
+  "navn:Marvel's Spider-Man": {
+    "id": 19565,
+    "navn": "Marvel's Spider-Man",
+    "ar": 2018,
+    "url": "https://www.igdb.com/games/marvels-spider-man",
+    "utvikler": [
+      "Insomniac Games"
+    ],
+    "utgiver": [
+      "Sony Interactive Entertainment"
+    ],
+    "skjermbilder": [
+      "bjoksdiwvkatzql3gi95",
+      "vfmpwxgrk6lubydwm4it",
+      "fmjzieghsgjfks7akhhy",
+      "pegynjc4fge2jzwkqoqi",
+      "gc3cpzbpddhfxj4nvaq1",
+      "o25kbk0jom2uvfm37l62",
+      "nofld5l3txxuqhp7j8cc",
+      "inft7cmgvqcionq0jtrn",
+      "fozp4i9v0b1w0uucoii8",
+      "ytkccnptotyzm9xuorks",
+      "buzcfrd5g9umokl8eyy0",
+      "kzjckffwuqaemo5rx6uu"
+    ],
+    "videoer": [
+      "X3ricWI0KHE",
+      "8EgWpFoOeYk",
+      "utVr-n0MaU0",
+      "Sz4JMXUCSK0",
+      "Gd0IjMXt0U0",
+      "CtKQwF7E15Q",
+      "L4MTPRu9Pr0",
+      "q4GdJVvdxss",
+      "2y3CGcyF7W4",
+      "_Sn5x1aLrUY",
+      "b5-_MvCWSfI",
+      "mlTLANyjdHw"
+    ]
+  },
+  "navn:God of War": {
+    "id": 19560,
+    "navn": "God of War",
+    "ar": 2018,
+    "url": "https://www.igdb.com/games/god-of-war--1",
+    "utvikler": [
+      "Santa Monica Studio"
+    ],
+    "utgiver": [
+      "Sony Interactive Entertainment"
+    ],
+    "skjermbilder": [
+      "rm35ytrytuka9qkylqyk",
+      "ywrkjcrbeemmb51flsfj",
+      "o4mg2wvhlcikaogvvzqe",
+      "wunlbofh23trw0u67gms",
+      "w5eazrrf4wdxjl4idfya",
+      "sctzwg",
+      "sctzwh",
+      "sctzwi",
+      "qseegzssgetrybgbplrv",
+      "sctzwl",
+      "sctzwm",
+      "jvdoaxza3cawklvof1sl",
+      "gpt3d0gpue5mat4kkso6",
+      "s2zdtxopibrfjbxvpj5h",
+      "r7hpzsqic1bjwyzn1bnq",
+      "mzg7f3xx57sf8rt7tja8",
+      "nee23o7rtpaqbu8g7byx",
+      "sctzwj",
+      "sctzwk"
+    ],
+    "videoer": [
+      "Q8-Si4M1b2U",
+      "GdJtyZRPsUM",
+      "rxrbXP546OU",
+      "iLr5BeiTha4",
+      "HqQMh_tij0c",
+      "CJ_GCPaKywg"
+    ]
+  },
+  "navn:Super Smash Bros. Ultimate": {
+    "id": 90101,
+    "navn": "Super Smash Bros. Ultimate",
+    "ar": 2018,
+    "url": "https://www.igdb.com/games/super-smash-bros-ultimate",
+    "utvikler": [
+      "Sora",
+      "Bandai Namco Studios"
+    ],
+    "utgiver": [
+      "Nintendo"
+    ],
+    "skjermbilder": [
+      "mi0pns4kpvku1mt9rj3c",
+      "mx0rezw9cvublfnbjalm",
+      "sc5rl9",
+      "sc5rla",
+      "poy3a7v02a5g1wg4usfq",
+      "notn8ahnbkglatmokc86",
+      "sc5rl6",
+      "sc5rl7",
+      "sctl7r",
+      "sctl7s",
+      "sc5rl8",
+      "sc5rl5",
+      "sctl7t"
+    ],
+    "videoer": [
+      "GY2YQzqydSw",
+      "nIZb2C6EMBA",
+      "w3Gt42kVgCw",
+      "8oPhDrn7juE",
+      "qpjFpt-7k_Y",
+      "8dkbBYO0Wts",
+      "76opiavw7jg",
+      "fe4Nb9nGLJE",
+      "2Ut7k8L8DMs",
+      "4-OrOkDLxmI",
+      "L93H7YC-83o"
+    ]
+  },
+  "navn:Five Nights at Freddy's": {
+    "id": 8499,
+    "navn": "Five Nights at Freddy's",
+    "ar": 2014,
+    "url": "https://www.igdb.com/games/five-nights-at-freddys",
+    "utvikler": [
+      "Scottgames"
+    ],
+    "utgiver": [
+      "Scottgames"
+    ],
+    "skjermbilder": [
+      "scuyij",
+      "scuyik",
+      "scuyil",
+      "scuyin",
+      "scuyio",
+      "scuyim",
+      "scuyir",
+      "scuyii",
+      "scuyiq",
+      "scuyip"
+    ],
+    "videoer": [
+      "RP4UTOek0-Y",
+      "GS-VcKmK7Gc"
+    ]
+  },
+  "navn:Brawl Stars": {
+    "id": 55945,
+    "navn": "Brawl Stars",
+    "ar": 2018,
+    "url": "https://www.igdb.com/games/brawl-stars",
+    "utvikler": [
+      "Supercell"
+    ],
+    "utgiver": [
+      "Supercell"
+    ],
+    "skjermbilder": [
+      "sc695m",
+      "scyewe",
+      "scyewf",
+      "scyewg",
+      "scyewi",
+      "scyewj",
+      "scyewk",
+      "scyewh"
+    ],
+    "videoer": [
+      "geBtyZP2qIM",
+      "vuAhNH2UL1Y"
+    ]
+  },
+  "id:8173": {
+    "id": 8173,
+    "navn": "Overwatch",
+    "ar": 2016,
+    "url": "https://www.igdb.com/games/overwatch",
+    "utvikler": [
+      "Blizzard Entertainment"
+    ],
+    "utgiver": [
+      "Blizzard Entertainment",
+      "Square Enix"
+    ],
+    "skjermbilder": [
+      "bpcshm1ryzyf4nwu0rkt",
+      "ao0jpev6qtvqlftjlhv5",
+      "xcyoi025lvvwnnrdargv",
+      "qyardon47coclwtjfwwr",
+      "aq1xangaqzrlhgetcrop"
+    ],
+    "videoer": [
+      "FqnKB22pOC0",
+      "dushZybUYnM",
+      "byhvUmpAA9c",
+      "l5kTATxt7bE",
+      "UEYp1RTvllM",
+      "IBIwGKDwnWY",
+      "OKv-GSArdPY"
+    ]
+  },
+  "navn:Sea of Thieves": {
+    "id": 11137,
+    "navn": "Sea of Thieves",
+    "ar": 2018,
+    "url": "https://www.igdb.com/games/sea-of-thieves",
+    "utvikler": [
+      "Rare"
+    ],
+    "utgiver": [
+      "Xbox Game Studios"
+    ],
+    "skjermbilder": [
+      "sc87lo",
+      "sc87ls",
+      "sc87lq",
+      "hfrxqeekkayfrtzpcr4p",
+      "sc87lp",
+      "sctkf3",
+      "sctkf4",
+      "sctkf5",
+      "wtyxpxbkcsviixw7qoqn",
+      "sctkf2",
+      "sc87lr",
+      "n9wkhvatyezjd8dvum1l",
+      "wmrmqtfblvzmodmevvue",
+      "g8nduq1eyrranuzbnz3m"
+    ],
+    "videoer": [
+      "pxUImwLw2eU",
+      "DwDBmEVX9dw",
+      "bQlsN6EO2oU",
+      "lF36PEN8ABI",
+      "DUg3yO_Lh6g",
+      "j9aUwwenheQ",
+      "aE_sEdInwMk",
+      "OVYP0qhz030",
+      "xRbTaMStHIM",
+      "rD974R24J-4",
+      "rbE8BnO6oug",
+      "D551JqlNRn4",
+      "r5JIBaasuE8",
+      "gl3UiHp0sz0",
+      "cOhLUE-Vi3E",
+      "BLRcFs5iyJ4"
+    ]
+  },
+  "navn:Beat Saber": {
+    "id": 83731,
+    "navn": "Beat Saber",
+    "ar": 2018,
+    "url": "https://www.igdb.com/games/beat-saber",
+    "utvikler": [
+      "Beat Games",
+      "Hyperbolic Magnetism"
+    ],
+    "utgiver": [
+      "Beat Games",
+      "Hyperbolic Magnetism"
+    ],
+    "skjermbilder": [
+      "psimaprjda5od1szsyz0",
+      "w2f30bcbyxcblxece4nd",
+      "mimtejhum1qsneebitnd",
+      "kbkhm3rjrpa1shfbdeo1",
+      "aoef9gml1cyjbslir1rs",
+      "gmpyop6obmhnlnirxlfh"
+    ],
+    "videoer": [
+      "-TOjQaI51Lw",
+      "3rIjcRK_BNU"
+    ]
+  },
+  "navn:Mario Kart 8 Deluxe": {
+    "id": 26764,
+    "navn": "Mario Kart 8 Deluxe",
+    "ar": 2017,
+    "url": "https://www.igdb.com/games/mario-kart-8-deluxe",
+    "utvikler": [
+      "Nintendo EPD Production Group No. 9",
+      "Nintendo Entertainment Planning & Development"
+    ],
+    "utgiver": [
+      "Nintendo"
+    ],
+    "skjermbilder": [
+      "k25mvvrzl2ko8rnjdpz7",
+      "xdzg7620kqx6i4zkm4tp",
+      "vmhgawm7zlvd8qqmk8ya",
+      "qoh5zyyom9pt9sfiu1vv",
+      "isnqp0khpg87nfpssd5k",
+      "sjmvyyxrudwmpfps77rt",
+      "niwpbmiwgkuuep26jz0a",
+      "uwi7duel81c43tikqeup",
+      "e7lig4czwkoyoqblh6zf",
+      "kjexiacfocg6wrz0cdbs",
+      "widay9y9r9nqelxu7spw",
+      "bvpqncieyfptsjncuwbf"
+    ],
+    "videoer": [
+      "5xUDkHudgbg",
+      "ZKB9FEXhJ68",
+      "tKlRN2YpxRE"
+    ]
+  },
+  "id:256092": {
+    "id": 256092,
+    "navn": "EA Sports FC 24",
+    "ar": 2023,
+    "url": "https://www.igdb.com/games/ea-sports-fc-24",
+    "utvikler": [
+      "EA Romania",
+      "EA Vancouver"
+    ],
+    "utgiver": [
+      "EA Sports"
+    ],
+    "skjermbilder": [
+      "scnbfu",
+      "scnbfr",
+      "scnbft",
+      "scnbfs",
+      "scnbfq",
+      "scnbfv",
+      "scnbfw"
+    ],
+    "videoer": [
+      "-vL01jbgENE",
+      "XhP3Xh4LMA8",
+      "N91EB85mq4E"
+    ]
+  },
+  "navn:Crossy Road": {
+    "id": 10635,
+    "navn": "Crossy Road",
+    "ar": 2014,
+    "url": "https://www.igdb.com/games/crossy-road",
+    "utvikler": [
+      "Hipster Whale"
+    ],
+    "utgiver": [
+      "Hipster Whale",
+      "OriginData",
+      "Yodo1 Games"
+    ],
+    "skjermbilder": [
+      "nznksozfrzubeawxjuvz",
+      "jzzrx8kefpf5bqo0rtbt",
+      "ix2xjlcpx8adeizpv8r4",
+      "lolzcybnkxydazn8s3wk"
+    ],
+    "videoer": [
+      "a3pTw0jmxlg"
+    ]
+  },
+  "navn:Human: Fall Flat": {
+    "id": 16992,
+    "navn": "Human: Fall Flat",
+    "ar": 2016,
+    "url": "https://www.igdb.com/games/human-fall-flat",
+    "utvikler": [
+      "No Brakes Games"
+    ],
+    "utgiver": [
+      "Curve Digital",
+      "505 Games"
+    ],
+    "skjermbilder": [
+      "y8djofabxrwxbzuvgngm",
+      "n9cqwrkkiktp5o7gggtj",
+      "bh2lvyq5rbsba1wdgnjc",
+      "eohsidatfx8wyw5ltzt6",
+      "fdvhhfc2sc1vitoq1g5c",
+      "jnw3fmkj9iwu7pf5h6s3",
+      "tnw2idnzg0ivtyya5q3e",
+      "jqgs0rlrxc0i8x0fqdzv",
+      "sc99xf",
+      "q4wepewwju3r024877gn",
+      "jis5ovvifmkwlkuvqzva",
+      "kzirzisqf4yulv84puxh"
+    ],
+    "videoer": [
+      "T_uA48H1-g4",
+      "-Edk59BqSEU",
+      "p7WmRe7XIrs",
+      "1ofhmeGam48"
+    ]
+  },
+  "navn:Hogwarts Legacy": {
+    "id": 136625,
+    "navn": "Hogwarts Legacy",
+    "ar": 2023,
+    "url": "https://www.igdb.com/games/hogwarts-legacy",
+    "utvikler": [
+      "Avalanche Software"
+    ],
+    "utgiver": [
+      "Warner Bros. Games"
+    ],
+    "skjermbilder": [
+      "sclo16",
+      "sclo10",
+      "sclo11",
+      "sclo13",
+      "sclo15",
+      "sclo14",
+      "sclo17",
+      "sclo0z",
+      "sclo12"
+    ],
+    "videoer": [
+      "BsC-Rl9GYy0",
+      "2AZmuZNu5LA",
+      "lutoaYeUVhw",
+      "TFp1vsPz2H4",
+      "WS4qPq20aVo",
+      "64gYTiV-LAk"
+    ]
+  },
+  "navn:It Takes Two": {
+    "id": 135243,
+    "navn": "It Takes Two",
+    "ar": 2021,
+    "url": "https://www.igdb.com/games/it-takes-two",
+    "utvikler": [
+      "Hazelight Studios"
+    ],
+    "utgiver": [
+      "Electronic Arts"
+    ],
+    "skjermbilder": [
+      "sc8cg6",
+      "sc8cg4",
+      "sc8cg5",
+      "sc8cg7"
+    ],
+    "videoer": [
+      "ohClxMmNLQQ",
+      "blwlcwlAXwA"
+    ]
+  },
+  "navn:Astro Bot": {
+    "id": 303811,
+    "navn": "Astro Bot",
+    "ar": 2024,
+    "url": "https://www.igdb.com/games/astro-bot",
+    "utvikler": [
+      "Team Asobi"
+    ],
+    "utgiver": [
+      "Sony Interactive Entertainment"
+    ],
+    "skjermbilder": [
+      "scsiqf",
+      "scsiqk",
+      "scsiqh",
+      "scsiqg",
+      "scsiqi",
+      "scsiqj"
+    ],
+    "videoer": [
+      "wHMNQzLG_Jg",
+      "unYFdcEjV9k",
+      "VV5cTl692po"
+    ]
+  },
+  "navn:Luigi's Mansion 3": {
+    "id": 109455,
+    "navn": "Luigi's Mansion 3",
+    "ar": 2019,
+    "url": "https://www.igdb.com/games/luigis-mansion-3",
+    "utvikler": [
+      "Next Level Games",
+      "Nintendo EPD Production Group No. 6"
+    ],
+    "utgiver": [
+      "Nintendo"
+    ],
+    "skjermbilder": [
+      "sc6vip",
+      "sc6ljf",
+      "sc6viq",
+      "sc6vis",
+      "sc6viv",
+      "sc6vit",
+      "sc6ljg",
+      "sc6vio",
+      "sc6vin",
+      "sc6viu",
+      "sc6vim",
+      "sc6vir"
+    ],
+    "videoer": [
+      "8w9-31FrjU8",
+      "GHhY-SUYOms"
+    ]
+  },
+  "navn:Horizon Zero Dawn": {
+    "id": 11156,
+    "navn": "Horizon Zero Dawn",
+    "ar": 2017,
+    "url": "https://www.igdb.com/games/horizon-zero-dawn",
+    "utvikler": [
+      "Guerrilla Games"
+    ],
+    "utgiver": [
+      "Sony Interactive Entertainment"
+    ],
+    "skjermbilder": [
+      "o7ehlmbjcvkeeltwreeg",
+      "gdc15kvjedin5c4v6cce",
+      "llwixfa0dy8fpex3tcwr",
+      "gko0jchtb85kbsc1dg9l",
+      "fmvburhlunnhs3mdqysc"
+    ],
+    "videoer": [
+      "Tk9_tTXvpRU",
+      "w9SaRenIbfQ",
+      "FDKe_vBayhU",
+      "FxSRW0MCeZU",
+      "lpzIMcBgvCk",
+      "u4-FCsiF5x4",
+      "J4WTJOE2ty8",
+      "y1x4hTbpaw4",
+      "Ss5XRrqB4ZQ",
+      "Ejnec9B2NyA"
+    ]
+  },
+  "navn:Ori and the Will of the Wisps": {
+    "id": 37001,
+    "navn": "Ori and the Will of the Wisps",
+    "ar": 2020,
+    "url": "https://www.igdb.com/games/ori-and-the-will-of-the-wisps",
+    "utvikler": [
+      "Moon Studios"
+    ],
+    "utgiver": [
+      "Xbox Game Studios",
+      "iam8bit"
+    ],
+    "skjermbilder": [
+      "sc8fwr",
+      "sc8fws",
+      "sc8fwt",
+      "sc8fwu",
+      "sc8fww",
+      "sc8fwn",
+      "sc8fwp",
+      "sc8fwo",
+      "sc8fwm",
+      "sc8fwl",
+      "sc8fwq",
+      "sc8fwv"
+    ],
+    "videoer": [
+      "2kPSl2vyu2Y",
+      "2reK8k8nwBc",
+      "kd0zbNw1VOg",
+      "dqdu_H66kL8"
+    ]
+  },
+  "id:547": {
+    "id": 547,
+    "navn": "Gears of War",
+    "ar": 2006,
+    "url": "https://www.igdb.com/games/gears-of-war",
+    "utvikler": [
+      "Epic Games"
+    ],
+    "utgiver": [
+      "Microsoft Game Studios"
+    ],
+    "skjermbilder": [
+      "gvcptdtdmlkmvynxas7d",
+      "txccwmvw61dnxospzh3w",
+      "fvidgpneu6qgpga8sbss",
+      "qfbhiurzrro8frjaz2oy",
+      "xsx6p2nro5vjl1lkhcxg"
+    ],
+    "videoer": [
+      "0zHDKi4wbGE",
+      "YdbB2dQqT1g",
+      "ghy_7e76BO0"
+    ]
+  }
+}
